@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-22T00:09:50.051053",
+    "total_leads": 5,
+    "valid_leads": 5,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Medina Dentist Hub 1",
+      "category": "Dentist",
+      "address": "159 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 6 66 88 78 37",
+      "email": null,
+      "website": null,
+      "rating": 4.4,
+      "reviews": 96,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-22 00:09:50",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 50,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 159 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Dentist Hub 1 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Dentist Hub 1, c'est [Votre Nom]. J'appelle les Dentist de 159 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Dentist à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Atlas Dentist Center 5",
+      "category": "Dentist",
+      "address": "123 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 6 13 83 99 88",
+      "email": "contact@example-4.com",
+      "website": "https://example-4591.com",
+      "rating": 2.7,
+      "reviews": 323,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-22 00:09:50",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 123 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Dentist Center 5 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Dentist Center 5, c'est [Votre Nom]. J'appelle les Dentist de 123 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Dentist à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Maghreb Dentist Services 4",
+      "category": "Dentist",
+      "address": "131 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 7 34 34 19 73",
+      "email": "contact@example-3.com",
+      "website": "https://example-3868.com",
+      "rating": 4.5,
+      "reviews": 466,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-22 00:09:50",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 131 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Dentist Services 4 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Dentist Services 4, c'est [Votre Nom]. J'appelle les Dentist de 131 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Dentist à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Imperial Dentist Services 2",
+      "category": "Dentist",
+      "address": "40 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 5 44 28 16 40",
+      "email": null,
+      "website": "https://example-1438.com",
+      "rating": 4.7,
+      "reviews": 269,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-22 00:09:50",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 40 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Dentist Services 2 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Dentist Services 2, c'est [Votre Nom]. J'appelle les Dentist de 40 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Dentist à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Sahara Dentist Experts 3",
+      "category": "Dentist",
+      "address": "83 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 6 95 77 34 27",
+      "email": "contact@example-2.com",
+      "website": "https://example-2213.com",
+      "rating": 4.3,
+      "reviews": 266,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-22 00:09:50",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 83 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Dentist Experts 3 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Dentist Experts 3, c'est [Votre Nom]. J'appelle les Dentist de 83 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Dentist à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    }
+  ]
+}

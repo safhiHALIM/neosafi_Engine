@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T01:21:28.931304",
+    "total_leads": 20,
+    "valid_leads": 20,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Maison Restaurant",
+      "category": "Restaurant",
+      "address": "58 Avenue de la Gare, Paris, France",
+      "phone": "02 98 18 85 74",
+      "email": null,
+      "website": null,
+      "rating": 3.1,
+      "reviews": 44,
+      "maps_link": "https://maps.google.com/?q=Maison+Restaurant",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 58 Avenue de la Gare, Paris, France, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maison Restaurant 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maison Restaurant, c'est [Votre Nom]. J'appelle les Restaurant de 58 Avenue de la Gare, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Restaurant à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Restaurant Passion 9",
+      "category": "Restaurant",
+      "address": "43 Rue de la République, Paris, France",
+      "phone": "03 19 35 30 23",
+      "email": "contact@restaurant-passion-9.fr",
+      "website": "https://www.restaurant-passion-9.example-site.com",
+      "rating": 3.0,
+      "reviews": 61,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Passion+9",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 43 Rue de la République, Paris, France, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Passion 9 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Passion 9, c'est [Votre Nom]. J'appelle les Restaurant de 43 Rue de la République, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Restaurant à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Restaurant Rapide",
+      "category": "Restaurant",
+      "address": "149 Rue de Paris, Paris, France",
+      "phone": "01 85 67 54 44",
+      "email": "contact@restaurant-rapide.fr",
+      "website": "https://www.restaurant-rapide.example-site.com",
+      "rating": 2.9,
+      "reviews": 11,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Rapide",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 149 Rue de Paris, Paris, France, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Rapide 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Rapide, c'est [Votre Nom]. J'appelle les Restaurant de 149 Rue de Paris, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Restaurant à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Restaurant Martin",
+      "category": "Restaurant",
+      "address": "80 Place de la Mairie, Paris, France",
+      "phone": "05 22 76 21 59",
+      "email": "contact@restaurant-martin.fr",
+      "website": "https://www.restaurant-martin.example-site.com",
+      "rating": 2.6,
+      "reviews": 37,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Martin",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 80 Place de la Mairie, Paris, France, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Martin 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Martin, c'est [Votre Nom]. J'appelle les Restaurant de 80 Place de la Mairie, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Restaurant à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Le Petit Restaurant",
+      "category": "Restaurant",
+      "address": "143 Rue de Paris, Paris, France",
+      "phone": "04 38 63 89 53",
+      "email": "contact@le-petit-restaurant.fr",
+      "website": "https://www.le-petit-restaurant.example-site.com",
+      "rating": 2.5,
+      "reviews": 55,
+      "maps_link": "https://maps.google.com/?q=Le+Petit+Restaurant",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 143 Rue de Paris, Paris, France, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Le Petit Restaurant 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Le Petit Restaurant, c'est [Votre Nom]. J'appelle les Restaurant de 143 Rue de Paris, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Restaurant à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Le Restaurant",
+      "category": "Restaurant",
+      "address": "146 Rue Pasteur, Paris, France",
+      "phone": "09 82 59 29 78",
+      "email": null,
+      "website": "https://www.le-restaurant.example-site.com",
+      "rating": 3.2,
+      "reviews": 97,
+      "maps_link": "https://maps.google.com/?q=Le+Restaurant",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 146 Rue Pasteur, Paris, France, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Le Restaurant 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Le Restaurant, c'est [Votre Nom]. J'appelle les Restaurant de 146 Rue Pasteur, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Restaurant à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "La Restaurant",
+      "category": "Restaurant",
+      "address": "97 Avenue du Général de Gaulle, Paris, France",
+      "phone": "01 23 72 87 26",
+      "email": "contact@la-restaurant.fr",
+      "website": "https://www.la-restaurant.example-site.com",
+      "rating": 2.5,
+      "reviews": 80,
+      "maps_link": "https://maps.google.com/?q=La+Restaurant",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 97 Avenue du Général de Gaulle, Paris, France, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour La Restaurant 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour La Restaurant, c'est [Votre Nom]. J'appelle les Restaurant de 97 Avenue du Général de Gaulle, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Restaurant à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Espace Restaurant 7",
+      "category": "Restaurant",
+      "address": "38 Rue des Fleurs, Paris, France",
+      "phone": "04 88 71 12 78",
+      "email": "contact@espace-restaurant-7.fr",
+      "website": "https://www.espace-restaurant-7.example-site.com",
+      "rating": 4.2,
+      "reviews": 78,
+      "maps_link": "https://maps.google.com/?q=Espace+Restaurant+7",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 38 Rue des Fleurs, Paris, France, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Espace Restaurant 7 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Espace Restaurant 7, c'est [Votre Nom]. J'appelle les Restaurant de 38 Rue des Fleurs, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Restaurant à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Restaurant Prestige",
+      "category": "Restaurant",
+      "address": "101 Avenue Foch, Paris, France",
+      "phone": "04 44 38 95 51",
+      "email": null,
+      "website": "https://www.restaurant-prestige.example-site.com",
+      "rating": 4.3,
+      "reviews": 8,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Prestige",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": true,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 101 Avenue Foch, Paris, France, j'ai remarqué que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.\n\nEn tant que spécialiste du digital local, je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Prestige 👋 J'ai vu que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité. Je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Prestige, c'est [Votre Nom]. J'appelle les Restaurant de 101 Avenue Foch, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.\nVALUE: On aide spécifiquement les Restaurant à générer rapidement des avis positifs pour dépasser vos concurrents. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "low_reviews",
+        "pain_point": "vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité",
+        "solution": "générer rapidement des avis positifs pour dépasser vos concurrents"
+      }
+    },
+    {
+      "name": "Au Bon Restaurant",
+      "category": "Restaurant",
+      "address": "3 Rue des Fleurs, Paris, France",
+      "phone": "04 10 60 15 43",
+      "email": "contact@au-bon-restaurant.fr",
+      "website": "https://www.au-bon-restaurant.example-site.com",
+      "rating": 2.8,
+      "reviews": 86,
+      "maps_link": "https://maps.google.com/?q=Au+Bon+Restaurant",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 3 Rue des Fleurs, Paris, France, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Au Bon Restaurant 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Au Bon Restaurant, c'est [Votre Nom]. J'appelle les Restaurant de 3 Rue des Fleurs, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Restaurant à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Restaurant Expert 13",
+      "category": "Restaurant",
+      "address": "26 Rue Pasteur, Paris, France",
+      "phone": "02 94 54 83 86",
+      "email": "contact@restaurant-expert-13.fr",
+      "website": "https://www.restaurant-expert-13.example-site.com",
+      "rating": 4.2,
+      "reviews": 3,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Expert+13",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": true,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 26 Rue Pasteur, Paris, France, j'ai remarqué que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.\n\nEn tant que spécialiste du digital local, je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Expert 13 👋 J'ai vu que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité. Je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Expert 13, c'est [Votre Nom]. J'appelle les Restaurant de 26 Rue Pasteur, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.\nVALUE: On aide spécifiquement les Restaurant à générer rapidement des avis positifs pour dépasser vos concurrents. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "low_reviews",
+        "pain_point": "vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité",
+        "solution": "générer rapidement des avis positifs pour dépasser vos concurrents"
+      }
+    },
+    {
+      "name": "Maison Restaurant",
+      "category": "Restaurant",
+      "address": "56 Rue Gambetta, Paris, France",
+      "phone": "01 81 69 98 13",
+      "email": null,
+      "website": "https://www.maison-restaurant.example-site.com",
+      "rating": 4.2,
+      "reviews": 89,
+      "maps_link": "https://maps.google.com/?q=Maison+Restaurant",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 56 Rue Gambetta, Paris, France, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maison Restaurant 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maison Restaurant, c'est [Votre Nom]. J'appelle les Restaurant de 56 Rue Gambetta, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Restaurant à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "La Restaurant 3",
+      "category": "Restaurant",
+      "address": "34 Place de la Mairie, Paris, France",
+      "phone": "03 76 40 52 12",
+      "email": "contact@la-restaurant-3.fr",
+      "website": "https://www.la-restaurant-3.example-site.com",
+      "rating": 4.4,
+      "reviews": 37,
+      "maps_link": "https://maps.google.com/?q=La+Restaurant+3",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 34 Place de la Mairie, Paris, France, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour La Restaurant 3 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour La Restaurant 3, c'est [Votre Nom]. J'appelle les Restaurant de 34 Place de la Mairie, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Restaurant à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Restaurant Durand",
+      "category": "Restaurant",
+      "address": "149 Rue Pasteur, Paris, France",
+      "phone": "03 11 45 97 31",
+      "email": "contact@restaurant-durand.fr",
+      "website": "https://www.restaurant-durand.example-site.com",
+      "rating": 4.3,
+      "reviews": 56,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Durand",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 149 Rue Pasteur, Paris, France, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Durand 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Durand, c'est [Votre Nom]. J'appelle les Restaurant de 149 Rue Pasteur, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Restaurant à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Restaurant Leroy",
+      "category": "Restaurant",
+      "address": "79 Boulevard Carnot, Paris, France",
+      "phone": "01 74 21 18 55",
+      "email": "contact@restaurant-leroy.fr",
+      "website": "https://www.restaurant-leroy.example-site.com",
+      "rating": 4.7,
+      "reviews": 10,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Leroy",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": true,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 79 Boulevard Carnot, Paris, France, j'ai remarqué que le manque d'avis clients rend votre fiche moins attractive aux yeux des prospects.\n\nEn tant que spécialiste du digital local, je peux vous aider à accumuler des témoignages qui prouveront votre qualité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Leroy 👋 J'ai vu que le manque d'avis clients rend votre fiche moins attractive aux yeux des prospects. Je peux vous aider à accumuler des témoignages qui prouveront votre qualité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Leroy, c'est [Votre Nom]. J'appelle les Restaurant de 79 Boulevard Carnot, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que le manque d'avis clients rend votre fiche moins attractive aux yeux des prospects.\nVALUE: On aide spécifiquement les Restaurant à accumuler des témoignages qui prouveront votre qualité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "low_reviews",
+        "pain_point": "le manque d'avis clients rend votre fiche moins attractive aux yeux des prospects",
+        "solution": "accumuler des témoignages qui prouveront votre qualité"
+      }
+    },
+    {
+      "name": "Restaurant Robert",
+      "category": "Restaurant",
+      "address": "133 Rue de la République, Paris, France",
+      "phone": "04 87 23 93 45",
+      "email": "contact@restaurant-robert.fr",
+      "website": "https://www.restaurant-robert.example-site.com",
+      "rating": 4.4,
+      "reviews": 92,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Robert",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 133 Rue de la République, Paris, France, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Robert 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Robert, c'est [Votre Nom]. J'appelle les Restaurant de 133 Rue de la République, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Restaurant à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Restaurant Express",
+      "category": "Restaurant",
+      "address": "78 Rue de Paris, Paris, France",
+      "phone": "05 17 15 36 85",
+      "email": "contact@restaurant-express.fr",
+      "website": "https://www.restaurant-express.example-site.com",
+      "rating": 4.6,
+      "reviews": 46,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Express",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 78 Rue de Paris, Paris, France, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Express 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Express, c'est [Votre Nom]. J'appelle les Restaurant de 78 Rue de Paris, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Restaurant à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Maison Restaurant",
+      "category": "Restaurant",
+      "address": "68 Boulevard de la Liberté, Paris, France",
+      "phone": "03 65 13 56 42",
+      "email": "contact@maison-restaurant.fr",
+      "website": "https://www.maison-restaurant.example-site.com",
+      "rating": 4.6,
+      "reviews": 88,
+      "maps_link": "https://maps.google.com/?q=Maison+Restaurant",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 68 Boulevard de la Liberté, Paris, France, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maison Restaurant 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maison Restaurant, c'est [Votre Nom]. J'appelle les Restaurant de 68 Boulevard de la Liberté, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Restaurant à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Restaurant Idéal",
+      "category": "Restaurant",
+      "address": "132 Avenue Jean Jaurès, Paris, France",
+      "phone": "02 22 52 19 65",
+      "email": "contact@restaurant-ideal.fr",
+      "website": "https://www.restaurant-ideal.example-site.com",
+      "rating": 4.8,
+      "reviews": 139,
+      "maps_link": "https://maps.google.com/?q=Restaurant+Idéal",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 0,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 132 Avenue Jean Jaurès, Paris, France, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Restaurant Idéal 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Restaurant Idéal, c'est [Votre Nom]. J'appelle les Restaurant de 132 Avenue Jean Jaurès, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Restaurant à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    },
+    {
+      "name": "Au Bon Restaurant",
+      "category": "Restaurant",
+      "address": "50 Rue de la République, Paris, France",
+      "phone": "02 52 68 31 35",
+      "email": "contact@au-bon-restaurant.fr",
+      "website": "https://www.au-bon-restaurant.example-site.com",
+      "rating": 4.5,
+      "reviews": 20,
+      "maps_link": "https://maps.google.com/?q=Au+Bon+Restaurant",
+      "scraped_at": "2025-12-21 01:21:28",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 0,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à 50 Rue de la République, Paris, France, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Au Bon Restaurant 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Au Bon Restaurant, c'est [Votre Nom]. J'appelle les Restaurant de 50 Rue de la République, Paris, France pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Restaurant à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    }
+  ]
+}

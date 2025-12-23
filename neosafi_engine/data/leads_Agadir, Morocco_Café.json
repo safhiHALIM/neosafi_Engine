@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T04:30:26.530715",
+    "total_leads": 2,
+    "valid_leads": 2,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Café Agadir",
+      "category": "Café",
+      "address": "Café Agadir, Avenue du Commandant Driss Harti, Jamila 1, Arrondissement de Ben M'Sick مقاطعة ابن امسيك, Préfecture d'arrondissements de Ben M'sick عمالة مقاطعات ابن مسيك, Casablanca ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ الدار البيضاء, Pachalik de Casablanca باشوية الدار البيضاء, Préfecture de Casablanca عمالة الدار البيضاء, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 20452, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:30:26",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Café à Café Agadir, Avenue du Commandant Driss Harti, Jamila 1, Arrondissement de Ben M'Sick مقاطعة ابن امسيك, Préfecture d'arrondissements de Ben M'sick عمالة مقاطعات ابن مسيك, Casablanca ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ الدار البيضاء, Pachalik de Casablanca باشوية الدار البيضاء, Préfecture de Casablanca عمالة الدار البيضاء, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 20452, Maroc ⵍⵎⵖⵔⵉⴱ المغرب, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Café Agadir 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Café Agadir, c'est [Votre Nom]. J'appelle les Café de Café Agadir, Avenue du Commandant Driss Harti, Jamila 1, Arrondissement de Ben M'Sick مقاطعة ابن امسيك, Préfecture d'arrondissements de Ben M'sick عمالة مقاطعات ابن مسيك, Casablanca ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ الدار البيضاء, Pachalik de Casablanca باشوية الدار البيضاء, Préfecture de Casablanca عمالة الدار البيضاء, Casablanca-Settat ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ-ⵙⵟⵟⴰⵜ الدار البيضاء-سطات, 20452, Maroc ⵍⵎⵖⵔⵉⴱ المغرب pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Café à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Café par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Cafe Agadir",
+      "category": "Café",
+      "address": "Cafe Agadir, Av.Moulay Rachid, Boukhalef ⴱⵓⵅⴰⵍⴼ بوخالف, arrondissement de Tanger-Medina طنجة المدينة, Tanger طنجة, Pachalik de Tanger باشوية طنجة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, 90045, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:30:26",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Café à Cafe Agadir, Av.Moulay Rachid, Boukhalef ⴱⵓⵅⴰⵍⴼ بوخالف, arrondissement de Tanger-Medina طنجة المدينة, Tanger طنجة, Pachalik de Tanger باشوية طنجة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, 90045, Maroc ⵍⵎⵖⵔⵉⴱ المغرب, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Cafe Agadir 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Cafe Agadir, c'est [Votre Nom]. J'appelle les Café de Cafe Agadir, Av.Moulay Rachid, Boukhalef ⴱⵓⵅⴰⵍⴼ بوخالف, arrondissement de Tanger-Medina طنجة المدينة, Tanger طنجة, Pachalik de Tanger باشوية طنجة, Préfecture de Tanger-Assilah عمالة طنجة-أصيلة, Tanger-Tétouan-Al Hoceïma ⵟⴰⵏⵊ-ⵟⵉⵜⴰⵡⵉⵏ-ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة, 90045, Maroc ⵍⵎⵖⵔⵉⴱ المغرب pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Café à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Café par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    }
+  ]
+}

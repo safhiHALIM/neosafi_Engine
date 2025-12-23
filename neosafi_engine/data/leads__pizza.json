@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T23:52:11.956018",
+    "total_leads": 5,
+    "valid_leads": 5,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, Uvu Uda, Askira-Uba, Borno State, Nigeria",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des pizza à Pizza, Uvu Uda, Askira-Uba, Borno State, Nigeria, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pizza 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pizza, c'est [Votre Nom]. J'appelle les pizza de Pizza, Uvu Uda, Askira-Uba, Borno State, Nigeria pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les pizza à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 pizza par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, Rue Labrouste, Quartier Saint-Lambert, 15th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75015, France",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des pizza à Pizza, Rue Labrouste, Quartier Saint-Lambert, 15th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75015, France, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pizza 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pizza, c'est [Votre Nom]. J'appelle les pizza de Pizza, Rue Labrouste, Quartier Saint-Lambert, 15th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75015, France pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les pizza à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 pizza par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, Rue Marguerite de Rochechouart, Quartier de Rochechouart, 9th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75009, France",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des pizza à Pizza, Rue Marguerite de Rochechouart, Quartier de Rochechouart, 9th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75009, France, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pizza 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pizza, c'est [Votre Nom]. J'appelle les pizza de Pizza, Rue Marguerite de Rochechouart, Quartier de Rochechouart, 9th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75009, France pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les pizza à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 pizza par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, 35, Via Giulio Rocco, Garbatella, Municipio Roma VIII, Rome, Roma Capitale, Lazio, 00145, Italy",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des pizza à Pizza, 35, Via Giulio Rocco, Garbatella, Municipio Roma VIII, Rome, Roma Capitale, Lazio, 00145, Italy, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pizza 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pizza, c'est [Votre Nom]. J'appelle les pizza de Pizza, 35, Via Giulio Rocco, Garbatella, Municipio Roma VIII, Rome, Roma Capitale, Lazio, 00145, Italy pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les pizza à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 pizza par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, Via Corrado Segre, San Paolo, Municipio Roma VIII, Rome, Roma Capitale, Lazio, 00146, Italy",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des pizza à Pizza, Via Corrado Segre, San Paolo, Municipio Roma VIII, Rome, Roma Capitale, Lazio, 00146, Italy, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pizza 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pizza, c'est [Votre Nom]. J'appelle les pizza de Pizza, Via Corrado Segre, San Paolo, Municipio Roma VIII, Rome, Roma Capitale, Lazio, 00146, Italy pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les pizza à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 pizza par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    }
+  ]
+}

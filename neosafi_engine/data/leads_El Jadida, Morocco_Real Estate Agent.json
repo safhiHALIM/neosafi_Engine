@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T02:49:30.759372",
+    "total_leads": 20,
+    "valid_leads": 20,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Sahara Real Estate Agent Pro 17",
+      "category": "Real Estate Agent",
+      "address": "189 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 6 91 85 16 39",
+      "email": null,
+      "website": null,
+      "rating": 3.0,
+      "reviews": 92,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 189 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Real Estate Agent Pro 17 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Real Estate Agent Pro 17, c'est [Votre Nom]. J'appelle les Real Estate Agent de 189 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Real Estate Agent à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Imperial Real Estate Agent Artisan 11",
+      "category": "Real Estate Agent",
+      "address": "183 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 5 17 13 91 10",
+      "email": null,
+      "website": null,
+      "rating": 4.7,
+      "reviews": 1,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 183 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Real Estate Agent Artisan 11 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Real Estate Agent Artisan 11, c'est [Votre Nom]. J'appelle les Real Estate Agent de 183 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Real Estate Agent à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Riad Real Estate Agent Pro 20",
+      "category": "Real Estate Agent",
+      "address": "194 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 5 16 82 70 27",
+      "email": "contact@example-19.com",
+      "website": "https://example-19440.com",
+      "rating": 3.3,
+      "reviews": 43,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 55,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 194 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Real Estate Agent Pro 20 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Real Estate Agent Pro 20, c'est [Votre Nom]. J'appelle les Real Estate Agent de 194 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Real Estate Agent à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Casablanca Real Estate Agent Group 9",
+      "category": "Real Estate Agent",
+      "address": "142 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 6 44 73 66 21",
+      "email": "contact@example-8.com",
+      "website": "https://example-8608.com",
+      "rating": 3.8,
+      "reviews": 122,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 50,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 142 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Real Estate Agent Group 9 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Real Estate Agent Group 9, c'est [Votre Nom]. J'appelle les Real Estate Agent de 142 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Real Estate Agent à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Sahara Real Estate Agent Group 18",
+      "category": "Real Estate Agent",
+      "address": "157 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 7 85 57 49 80",
+      "email": null,
+      "website": null,
+      "rating": 4.9,
+      "reviews": 49,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 50,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 157 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Real Estate Agent Group 18 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Real Estate Agent Group 18, c'est [Votre Nom]. J'appelle les Real Estate Agent de 157 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Real Estate Agent à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Maghreb Real Estate Agent Pro 19",
+      "category": "Real Estate Agent",
+      "address": "114 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 7 31 56 51 46",
+      "email": null,
+      "website": null,
+      "rating": 4.3,
+      "reviews": 220,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 50,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 114 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Real Estate Agent Pro 19 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Real Estate Agent Pro 19, c'est [Votre Nom]. J'appelle les Real Estate Agent de 114 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Real Estate Agent à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Oasis Real Estate Agent Pro 1",
+      "category": "Real Estate Agent",
+      "address": "196 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 7 30 26 35 17",
+      "email": "contact@example-0.com",
+      "website": "https://example-0770.com",
+      "rating": 2.8,
+      "reviews": 460,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 196 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Real Estate Agent Pro 1 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Real Estate Agent Pro 1, c'est [Votre Nom]. J'appelle les Real Estate Agent de 196 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Real Estate Agent à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Maroc Real Estate Agent Hub 4",
+      "category": "Real Estate Agent",
+      "address": "156 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 6 33 93 13 57",
+      "email": null,
+      "website": "https://example-3469.com",
+      "rating": 3.3,
+      "reviews": 362,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 156 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Real Estate Agent Hub 4 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Real Estate Agent Hub 4, c'est [Votre Nom]. J'appelle les Real Estate Agent de 156 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Real Estate Agent à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Atlas Real Estate Agent Center 13",
+      "category": "Real Estate Agent",
+      "address": "67 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 5 27 93 51 59",
+      "email": "contact@example-12.com",
+      "website": "https://example-12702.com",
+      "rating": 3.3,
+      "reviews": 128,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 67 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Real Estate Agent Center 13 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Real Estate Agent Center 13, c'est [Votre Nom]. J'appelle les Real Estate Agent de 67 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Real Estate Agent à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Imperial Real Estate Agent Services 2",
+      "category": "Real Estate Agent",
+      "address": "103 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 5 44 20 12 82",
+      "email": "contact@example-1.com",
+      "website": "https://example-1744.com",
+      "rating": 2.5,
+      "reviews": 442,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 103 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Real Estate Agent Services 2 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Real Estate Agent Services 2, c'est [Votre Nom]. J'appelle les Real Estate Agent de 103 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Real Estate Agent à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Medina Real Estate Agent Solutions 16",
+      "category": "Real Estate Agent",
+      "address": "121 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 5 73 20 73 17",
+      "email": null,
+      "website": "https://example-15362.com",
+      "rating": 3.8,
+      "reviews": 93,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 121 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Real Estate Agent Solutions 16 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Real Estate Agent Solutions 16, c'est [Votre Nom]. J'appelle les Real Estate Agent de 121 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Real Estate Agent à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Maroc Real Estate Agent Experts 14",
+      "category": "Real Estate Agent",
+      "address": "54 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 7 55 73 36 51",
+      "email": "contact@example-13.com",
+      "website": "https://example-13473.com",
+      "rating": 4.3,
+      "reviews": 41,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 54 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Real Estate Agent Experts 14 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Real Estate Agent Experts 14, c'est [Votre Nom]. J'appelle les Real Estate Agent de 54 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Real Estate Agent à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "Atlas Real Estate Agent Pro 5",
+      "category": "Real Estate Agent",
+      "address": "199 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 7 30 88 24 88",
+      "email": "contact@example-4.com",
+      "website": "https://example-4651.com",
+      "rating": 4.5,
+      "reviews": 218,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 199 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Real Estate Agent Pro 5 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Real Estate Agent Pro 5, c'est [Votre Nom]. J'appelle les Real Estate Agent de 199 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Real Estate Agent à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "Sahara Real Estate Agent Group 3",
+      "category": "Real Estate Agent",
+      "address": "70 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 7 43 26 35 32",
+      "email": "contact@example-2.com",
+      "website": "https://example-2191.com",
+      "rating": 4.7,
+      "reviews": 349,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 70 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Real Estate Agent Group 3 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Real Estate Agent Group 3, c'est [Votre Nom]. J'appelle les Real Estate Agent de 70 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Real Estate Agent à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Medina Real Estate Agent Group 10",
+      "category": "Real Estate Agent",
+      "address": "1 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 6 84 92 51 89",
+      "email": "contact@example-9.com",
+      "website": "https://example-9830.com",
+      "rating": 4.5,
+      "reviews": 492,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 1 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Real Estate Agent Group 10 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Real Estate Agent Group 10, c'est [Votre Nom]. J'appelle les Real Estate Agent de 1 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Real Estate Agent à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Casablanca Real Estate Agent Solutions 15",
+      "category": "Real Estate Agent",
+      "address": "136 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 6 85 19 45 25",
+      "email": "contact@example-14.com",
+      "website": "https://example-14466.com",
+      "rating": 4.2,
+      "reviews": 417,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 136 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Real Estate Agent Solutions 15 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Real Estate Agent Solutions 15, c'est [Votre Nom]. J'appelle les Real Estate Agent de 136 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Real Estate Agent à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Royal Real Estate Agent Experts 7",
+      "category": "Real Estate Agent",
+      "address": "101 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 7 85 54 91 77",
+      "email": "contact@example-6.com",
+      "website": "https://example-6607.com",
+      "rating": 4.9,
+      "reviews": 124,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 101 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Royal Real Estate Agent Experts 7 👋 J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google. Je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Royal Real Estate Agent Experts 7, c'est [Votre Nom]. J'appelle les Real Estate Agent de 101 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\nVALUE: On aide spécifiquement les Real Estate Agent à optimiser votre SEO local pour être le premier résultat de votre ville. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "votre site n'apparaît pas assez haut dans les résultats locaux de Google",
+        "solution": "optimiser votre SEO local pour être le premier résultat de votre ville"
+      }
+    },
+    {
+      "name": "Imperial Real Estate Agent Artisan 8",
+      "category": "Real Estate Agent",
+      "address": "37 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 7 92 62 73 94",
+      "email": "contact@example-7.com",
+      "website": "https://example-7534.com",
+      "rating": 4.7,
+      "reviews": 22,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 37 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Real Estate Agent Artisan 8 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Real Estate Agent Artisan 8, c'est [Votre Nom]. J'appelle les Real Estate Agent de 37 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Real Estate Agent à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Atlas Real Estate Agent Services 6",
+      "category": "Real Estate Agent",
+      "address": "6 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 7 45 76 88 89",
+      "email": null,
+      "website": "https://example-5640.com",
+      "rating": 4.7,
+      "reviews": 195,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 6 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Real Estate Agent Services 6 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Real Estate Agent Services 6, c'est [Votre Nom]. J'appelle les Real Estate Agent de 6 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Real Estate Agent à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    },
+    {
+      "name": "Medina Real Estate Agent Hub 12",
+      "category": "Real Estate Agent",
+      "address": "46 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 7 27 71 50 63",
+      "email": null,
+      "website": "https://example-11934.com",
+      "rating": 4.5,
+      "reviews": 172,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:49:30",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Real Estate Agent à 46 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Real Estate Agent Hub 12 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Real Estate Agent Hub 12, c'est [Votre Nom]. J'appelle les Real Estate Agent de 46 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Real Estate Agent à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Real Estate Agent par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    }
+  ]
+}

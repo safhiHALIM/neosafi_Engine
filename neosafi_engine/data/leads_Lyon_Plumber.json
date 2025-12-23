@@ -1,0 +1,100 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T01:12:05.739514",
+    "total_leads": 3,
+    "valid_leads": 3,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Plombier 7",
+      "category": "Plumber",
+      "address": "Lyon",
+      "phone": null,
+      "website": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/search/Plumber+in+Lyon/@45.878413,4.1693334,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "scraped_at": "2025-12-21 01:12:04",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à Lyon, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Plombier 7 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Plombier 7, c'est [Votre Nom]. J'appelle les Plumber de Lyon pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Plumber à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Plomberie Roche",
+      "category": "Plumber",
+      "address": "Lyon",
+      "phone": null,
+      "website": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/place/Plombier+7/@45.878413,4.1693334,9z/data=!4m10!1m2!2m1!1sPlumber+in+Lyon!3m6!1s0x47f4eb68b1142467:0xd05d6ef0ab397b35!8m2!3d45.8803093!4d4.701886!15sCg9QbHVtYmVyIGluIEx5b25aESIPcGx1bWJlciBpbiBseW9ukgEHcGx1bWJlcpoBI0NoWkRTVWhOTUc5blMwVkpRMEZuVFVSdmJGOXhNV1pCRUFF4AEA-gEFCJABEEQ!16s%2Fg%2F11lzh3k4fz?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "scraped_at": "2025-12-21 01:12:04",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à Lyon, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Plomberie Roche 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Plomberie Roche, c'est [Votre Nom]. J'appelle les Plumber de Lyon pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Plumber à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Dépannage 24 - plomberie chauffage lyon",
+      "category": "Plumber",
+      "address": "Lyon",
+      "phone": null,
+      "website": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/place/Plomberie+Roche/@45.878413,4.1693334,9z/data=!4m10!1m2!2m1!1sPlumber+in+Lyon!3m6!1s0x47f4eb9438d27265:0xb86f1a97dbd4a091!8m2!3d45.7558096!4d4.8650808!15sCg9QbHVtYmVyIGluIEx5b25aESIPcGx1bWJlciBpbiBseW9ukgEHcGx1bWJlcpoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSWWVGcGxNRFozUlJBQuABAPoBBAgAEEY!16s%2Fg%2F11fqd4w_p4?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "scraped_at": "2025-12-21 01:12:04",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à Lyon, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Dépannage 24 - plomberie chauffage lyon 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Dépannage 24 - plomberie chauffage lyon, c'est [Votre Nom]. J'appelle les Plumber de Lyon pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Plumber à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "category": "Dentist",
+  "city": "Agadir, Morocco",
+  "timestamp": "2025-12-21T05:27:41.749827",
+  "results": [
+    {
+      "name": "Dentist Aourir",
+      "category": "Dentist",
+      "address": "Dentist Aourir, RP1001, Aourir, ca\u00efdat d'Aourir, cercle d'Agadir-Atlantique, Agadir Ida-Outanane Prefecture, Souss-Massa, 80752, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 05:27:41"
+    }
+  ]
+}

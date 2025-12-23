@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T02:44:56.223569",
+    "total_leads": 20,
+    "valid_leads": 20,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Maghreb Coffee Shop Artisan 3",
+      "category": "Coffee Shop",
+      "address": "52 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 7 61 10 52 94",
+      "email": null,
+      "website": null,
+      "rating": 3.1,
+      "reviews": 475,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 52 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Coffee Shop Artisan 3 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Coffee Shop Artisan 3, c'est [Votre Nom]. J'appelle les Coffee Shop de 52 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Coffee Shop à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Imperial Coffee Shop Center 6",
+      "category": "Coffee Shop",
+      "address": "92 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 5 78 51 92 38",
+      "email": "contact@example-5.com",
+      "website": "https://example-5807.com",
+      "rating": 3.7,
+      "reviews": 312,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 92 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Coffee Shop Center 6 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Coffee Shop Center 6, c'est [Votre Nom]. J'appelle les Coffee Shop de 92 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Coffee Shop à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Imperial Coffee Shop Artisan 19",
+      "category": "Coffee Shop",
+      "address": "6 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 6 66 12 74 70",
+      "email": "contact@example-18.com",
+      "website": "https://example-18992.com",
+      "rating": 4.0,
+      "reviews": 377,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 6 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Coffee Shop Artisan 19 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Coffee Shop Artisan 19, c'est [Votre Nom]. J'appelle les Coffee Shop de 6 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Coffee Shop à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Riad Coffee Shop Experts 7",
+      "category": "Coffee Shop",
+      "address": "148 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 6 16 11 56 94",
+      "email": null,
+      "website": null,
+      "rating": 4.4,
+      "reviews": 217,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 148 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Coffee Shop Experts 7 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Coffee Shop Experts 7, c'est [Votre Nom]. J'appelle les Coffee Shop de 148 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Coffee Shop à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Maroc Coffee Shop Experts 10",
+      "category": "Coffee Shop",
+      "address": "195 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 7 44 93 20 43",
+      "email": null,
+      "website": null,
+      "rating": 4.9,
+      "reviews": 67,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 195 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Coffee Shop Experts 10 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Coffee Shop Experts 10, c'est [Votre Nom]. J'appelle les Coffee Shop de 195 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Coffee Shop à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Casablanca Coffee Shop Pro 11",
+      "category": "Coffee Shop",
+      "address": "40 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 7 55 97 54 76",
+      "email": null,
+      "website": null,
+      "rating": 4.5,
+      "reviews": 398,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 40 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Coffee Shop Pro 11 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Coffee Shop Pro 11, c'est [Votre Nom]. J'appelle les Coffee Shop de 40 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Coffee Shop à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Atlas Coffee Shop Pro 13",
+      "category": "Coffee Shop",
+      "address": "116 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 7 28 66 16 34",
+      "email": null,
+      "website": null,
+      "rating": 4.4,
+      "reviews": 197,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 116 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Coffee Shop Pro 13 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Coffee Shop Pro 13, c'est [Votre Nom]. J'appelle les Coffee Shop de 116 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Coffee Shop à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Maroc Coffee Shop Artisan 14",
+      "category": "Coffee Shop",
+      "address": "42 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 5 52 82 84 37",
+      "email": null,
+      "website": null,
+      "rating": 4.4,
+      "reviews": 80,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 42 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Coffee Shop Artisan 14 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Coffee Shop Artisan 14, c'est [Votre Nom]. J'appelle les Coffee Shop de 42 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Coffee Shop à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Maroc Coffee Shop Center 12",
+      "category": "Coffee Shop",
+      "address": "80 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 6 24 12 50 29",
+      "email": null,
+      "website": "https://example-11766.com",
+      "rating": 3.4,
+      "reviews": 351,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 80 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Coffee Shop Center 12 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Coffee Shop Center 12, c'est [Votre Nom]. J'appelle les Coffee Shop de 80 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Coffee Shop à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Imperial Coffee Shop Solutions 17",
+      "category": "Coffee Shop",
+      "address": "51 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 5 27 49 11 16",
+      "email": "contact@example-16.com",
+      "website": "https://example-16478.com",
+      "rating": 4.1,
+      "reviews": 360,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 51 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Coffee Shop Solutions 17 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Coffee Shop Solutions 17, c'est [Votre Nom]. J'appelle les Coffee Shop de 51 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Coffee Shop à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Maghreb Coffee Shop Solutions 20",
+      "category": "Coffee Shop",
+      "address": "8 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 7 48 29 97 53",
+      "email": null,
+      "website": "https://example-19510.com",
+      "rating": 3.5,
+      "reviews": 369,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 8 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Coffee Shop Solutions 20 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Coffee Shop Solutions 20, c'est [Votre Nom]. J'appelle les Coffee Shop de 8 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Coffee Shop à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Medina Coffee Shop Solutions 2",
+      "category": "Coffee Shop",
+      "address": "102 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 7 62 70 48 83",
+      "email": "contact@example-1.com",
+      "website": "https://example-1854.com",
+      "rating": 5.0,
+      "reviews": 193,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 102 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Coffee Shop Solutions 2 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Coffee Shop Solutions 2, c'est [Votre Nom]. J'appelle les Coffee Shop de 102 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Coffee Shop à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "Oasis Coffee Shop Pro 8",
+      "category": "Coffee Shop",
+      "address": "175 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 6 56 21 89 72",
+      "email": "contact@example-7.com",
+      "website": "https://example-7929.com",
+      "rating": 4.5,
+      "reviews": 220,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 175 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Coffee Shop Pro 8 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Coffee Shop Pro 8, c'est [Votre Nom]. J'appelle les Coffee Shop de 175 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Coffee Shop à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Maghreb Coffee Shop Hub 15",
+      "category": "Coffee Shop",
+      "address": "149 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 6 74 63 48 39",
+      "email": null,
+      "website": "https://example-14459.com",
+      "rating": 2.7,
+      "reviews": 325,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 149 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Coffee Shop Hub 15 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Coffee Shop Hub 15, c'est [Votre Nom]. J'appelle les Coffee Shop de 149 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Coffee Shop à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Atlas Coffee Shop Artisan 18",
+      "category": "Coffee Shop",
+      "address": "148 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 5 36 66 99 81",
+      "email": "contact@example-17.com",
+      "website": "https://example-17925.com",
+      "rating": 3.2,
+      "reviews": 313,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 148 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Coffee Shop Artisan 18 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Coffee Shop Artisan 18, c'est [Votre Nom]. J'appelle les Coffee Shop de 148 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Coffee Shop à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Casablanca Coffee Shop Hub 5",
+      "category": "Coffee Shop",
+      "address": "54 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 6 78 13 27 52",
+      "email": "contact@example-4.com",
+      "website": "https://example-4482.com",
+      "rating": 4.5,
+      "reviews": 30,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 54 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Coffee Shop Hub 5 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Coffee Shop Hub 5, c'est [Votre Nom]. J'appelle les Coffee Shop de 54 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Coffee Shop à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Maghreb Coffee Shop Hub 1",
+      "category": "Coffee Shop",
+      "address": "149 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 5 50 85 10 60",
+      "email": "contact@example-0.com",
+      "website": "https://example-0834.com",
+      "rating": 4.2,
+      "reviews": 280,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 149 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Coffee Shop Hub 1 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Coffee Shop Hub 1, c'est [Votre Nom]. J'appelle les Coffee Shop de 149 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Coffee Shop à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Sahara Coffee Shop Experts 9",
+      "category": "Coffee Shop",
+      "address": "160 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 7 40 12 38 90",
+      "email": "contact@example-8.com",
+      "website": "https://example-8487.com",
+      "rating": 4.9,
+      "reviews": 120,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 160 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Coffee Shop Experts 9 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Coffee Shop Experts 9, c'est [Votre Nom]. J'appelle les Coffee Shop de 160 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Coffee Shop à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Imperial Coffee Shop Solutions 16",
+      "category": "Coffee Shop",
+      "address": "23 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 6 42 31 19 46",
+      "email": "contact@example-15.com",
+      "website": "https://example-15466.com",
+      "rating": 4.6,
+      "reviews": 320,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 23 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Coffee Shop Solutions 16 👋 J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google. Je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Coffee Shop Solutions 16, c'est [Votre Nom]. J'appelle les Coffee Shop de 23 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\nVALUE: On aide spécifiquement les Coffee Shop à optimiser votre SEO local pour être le premier résultat de votre ville. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "votre site n'apparaît pas assez haut dans les résultats locaux de Google",
+        "solution": "optimiser votre SEO local pour être le premier résultat de votre ville"
+      }
+    },
+    {
+      "name": "Royal Coffee Shop Group 4",
+      "category": "Coffee Shop",
+      "address": "47 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 5 92 97 40 74",
+      "email": "contact@example-3.com",
+      "website": "https://example-3481.com",
+      "rating": 4.6,
+      "reviews": 371,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:44:56",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 0,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Coffee Shop à 47 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Royal Coffee Shop Group 4 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Royal Coffee Shop Group 4, c'est [Votre Nom]. J'appelle les Coffee Shop de 47 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Coffee Shop à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Coffee Shop par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    }
+  ]
+}

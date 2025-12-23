@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T01:43:18.263933",
+    "total_leads": 20,
+    "valid_leads": 20,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Maghreb Plumber Services 14",
+      "category": "Plumber",
+      "address": "14 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 5 56 54 32 69",
+      "email": "contact@example-13.com",
+      "website": "https://example-13167.com",
+      "rating": 4.1,
+      "reviews": 128,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 50,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 14 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Plumber Services 14 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Plumber Services 14, c'est [Votre Nom]. J'appelle les Plumber de 14 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Plumber à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Medina Plumber Solutions 1",
+      "category": "Plumber",
+      "address": "171 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 7 70 83 52 24",
+      "email": "contact@example-0.com",
+      "website": "https://example-0475.com",
+      "rating": 4.3,
+      "reviews": 7,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": true,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 171 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.\n\nEn tant que spécialiste du digital local, je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Plumber Solutions 1 👋 J'ai vu que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité. Je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Plumber Solutions 1, c'est [Votre Nom]. J'appelle les Plumber de 171 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.\nVALUE: On aide spécifiquement les Plumber à générer rapidement des avis positifs pour dépasser vos concurrents. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "low_reviews",
+        "pain_point": "vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité",
+        "solution": "générer rapidement des avis positifs pour dépasser vos concurrents"
+      }
+    },
+    {
+      "name": "Atlas Plumber Group 16",
+      "category": "Plumber",
+      "address": "85 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 5 12 39 38 14",
+      "email": null,
+      "website": "https://example-15432.com",
+      "rating": 3.9,
+      "reviews": 176,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 85 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Plumber Group 16 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Plumber Group 16, c'est [Votre Nom]. J'appelle les Plumber de 85 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Plumber à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Sahara Plumber Artisan 19",
+      "category": "Plumber",
+      "address": "13 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 5 41 10 68 46",
+      "email": "contact@example-18.com",
+      "website": "https://example-18622.com",
+      "rating": 4.5,
+      "reviews": 22,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 13 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Plumber Artisan 19 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Plumber Artisan 19, c'est [Votre Nom]. J'appelle les Plumber de 13 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Plumber à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Imperial Plumber Experts 11",
+      "category": "Plumber",
+      "address": "71 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 5 68 48 11 91",
+      "email": "contact@example-10.com",
+      "website": "https://example-10478.com",
+      "rating": 4.5,
+      "reviews": 173,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 71 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Plumber Experts 11 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Plumber Experts 11, c'est [Votre Nom]. J'appelle les Plumber de 71 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Plumber à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Sahara Plumber Experts 2",
+      "category": "Plumber",
+      "address": "35 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 5 19 19 70 41",
+      "email": "contact@example-1.com",
+      "website": "https://example-1284.com",
+      "rating": 5.0,
+      "reviews": 149,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 35 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Plumber Experts 2 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Plumber Experts 2, c'est [Votre Nom]. J'appelle les Plumber de 35 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Plumber à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Sahara Plumber Pro 3",
+      "category": "Plumber",
+      "address": "53 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 7 66 93 51 40",
+      "email": "contact@example-2.com",
+      "website": "https://example-2364.com",
+      "rating": 3.5,
+      "reviews": 427,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 53 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Plumber Pro 3 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Plumber Pro 3, c'est [Votre Nom]. J'appelle les Plumber de 53 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Plumber à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Riad Plumber Solutions 4",
+      "category": "Plumber",
+      "address": "153 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 5 81 93 37 35",
+      "email": null,
+      "website": "https://example-3889.com",
+      "rating": 4.0,
+      "reviews": 52,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 153 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Plumber Solutions 4 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Plumber Solutions 4, c'est [Votre Nom]. J'appelle les Plumber de 153 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Plumber à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Riad Plumber Artisan 5",
+      "category": "Plumber",
+      "address": "29 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 6 10 93 23 10",
+      "email": "contact@example-4.com",
+      "website": "https://example-4815.com",
+      "rating": 3.2,
+      "reviews": 281,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 29 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Plumber Artisan 5 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Plumber Artisan 5, c'est [Votre Nom]. J'appelle les Plumber de 29 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Plumber à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Riad Plumber Hub 9",
+      "category": "Plumber",
+      "address": "135 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 5 39 94 14 30",
+      "email": "contact@example-8.com",
+      "website": "https://example-8515.com",
+      "rating": 4.9,
+      "reviews": 246,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 135 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Plumber Hub 9 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Plumber Hub 9, c'est [Votre Nom]. J'appelle les Plumber de 135 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Plumber à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "Imperial Plumber Pro 10",
+      "category": "Plumber",
+      "address": "161 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 5 39 45 15 21",
+      "email": "contact@example-9.com",
+      "website": "https://example-9996.com",
+      "rating": 3.5,
+      "reviews": 170,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 161 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Plumber Pro 10 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Plumber Pro 10, c'est [Votre Nom]. J'appelle les Plumber de 161 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Plumber à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Maroc Plumber Hub 12",
+      "category": "Plumber",
+      "address": "101 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 5 89 70 86 62",
+      "email": "contact@example-11.com",
+      "website": "https://example-11826.com",
+      "rating": 3.4,
+      "reviews": 288,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 101 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Plumber Hub 12 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Plumber Hub 12, c'est [Votre Nom]. J'appelle les Plumber de 101 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Plumber à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Oasis Plumber Center 7",
+      "category": "Plumber",
+      "address": "100 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 7 45 92 26 60",
+      "email": "contact@example-6.com",
+      "website": "https://example-6884.com",
+      "rating": 4.6,
+      "reviews": 350,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 100 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Plumber Center 7 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Plumber Center 7, c'est [Votre Nom]. J'appelle les Plumber de 100 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Plumber à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Oasis Plumber Services 6",
+      "category": "Plumber",
+      "address": "175 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 5 33 31 20 39",
+      "email": "contact@example-5.com",
+      "website": "https://example-5825.com",
+      "rating": 4.6,
+      "reviews": 85,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 175 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Plumber Services 6 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Plumber Services 6, c'est [Votre Nom]. J'appelle les Plumber de 175 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Plumber à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Sahara Plumber Hub 8",
+      "category": "Plumber",
+      "address": "136 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 7 73 15 68 80",
+      "email": "contact@example-7.com",
+      "website": "https://example-7826.com",
+      "rating": 4.8,
+      "reviews": 472,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 136 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Plumber Hub 8 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Plumber Hub 8, c'est [Votre Nom]. J'appelle les Plumber de 136 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Plumber à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Maghreb Plumber Services 13",
+      "category": "Plumber",
+      "address": "173 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 5 18 74 80 41",
+      "email": "contact@example-12.com",
+      "website": "https://example-12429.com",
+      "rating": 5.0,
+      "reviews": 489,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 173 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Plumber Services 13 👋 J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google. Je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Plumber Services 13, c'est [Votre Nom]. J'appelle les Plumber de 173 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\nVALUE: On aide spécifiquement les Plumber à optimiser votre SEO local pour être le premier résultat de votre ville. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "votre site n'apparaît pas assez haut dans les résultats locaux de Google",
+        "solution": "optimiser votre SEO local pour être le premier résultat de votre ville"
+      }
+    },
+    {
+      "name": "Medina Plumber Center 15",
+      "category": "Plumber",
+      "address": "163 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 7 21 71 71 93",
+      "email": "contact@example-14.com",
+      "website": "https://example-14387.com",
+      "rating": 4.6,
+      "reviews": 441,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 163 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Plumber Center 15 👋 J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google. Je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Plumber Center 15, c'est [Votre Nom]. J'appelle les Plumber de 163 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\nVALUE: On aide spécifiquement les Plumber à optimiser votre SEO local pour être le premier résultat de votre ville. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "votre site n'apparaît pas assez haut dans les résultats locaux de Google",
+        "solution": "optimiser votre SEO local pour être le premier résultat de votre ville"
+      }
+    },
+    {
+      "name": "Casablanca Plumber Services 18",
+      "category": "Plumber",
+      "address": "88 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 5 64 23 43 48",
+      "email": "contact@example-17.com",
+      "website": "https://example-17152.com",
+      "rating": 4.9,
+      "reviews": 322,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 88 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Plumber Services 18 👋 J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google. Je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Plumber Services 18, c'est [Votre Nom]. J'appelle les Plumber de 88 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\nVALUE: On aide spécifiquement les Plumber à optimiser votre SEO local pour être le premier résultat de votre ville. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "votre site n'apparaît pas assez haut dans les résultats locaux de Google",
+        "solution": "optimiser votre SEO local pour être le premier résultat de votre ville"
+      }
+    },
+    {
+      "name": "Maroc Plumber Services 17",
+      "category": "Plumber",
+      "address": "151 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 5 80 85 74 52",
+      "email": null,
+      "website": "https://example-16991.com",
+      "rating": 4.5,
+      "reviews": 148,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 0,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 151 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Plumber Services 17 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Plumber Services 17, c'est [Votre Nom]. J'appelle les Plumber de 151 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Plumber à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    },
+    {
+      "name": "Royal Plumber Artisan 20",
+      "category": "Plumber",
+      "address": "68 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 5 25 38 42 57",
+      "email": "contact@example-19.com",
+      "website": "https://example-19541.com",
+      "rating": 4.7,
+      "reviews": 168,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 01:43:18",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 0,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Plumber à 68 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Royal Plumber Artisan 20 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Royal Plumber Artisan 20, c'est [Votre Nom]. J'appelle les Plumber de 68 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Plumber à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Plumber par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    }
+  ]
+}

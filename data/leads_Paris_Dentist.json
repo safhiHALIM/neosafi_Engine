@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Local \"Dentist\" Center 1",
+    "category": "\"Dentist\"",
+    "address": "96 Main St, \"Paris\"",
+    "phone": "+33 1 16 75 96",
+    "email": "contact@example-0.com",
+    "website": "https://www.example-0.com",
+    "rating": 3.9,
+    "reviews": 28,
+    "maps_link": "https://maps.google.com/?q=Local+\"Dentist\"+Center+1",
+    "scraped_at": "2025-12-20 14:40:54",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 80,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche \"Dentist\" à 96 Main St, \"Paris\" et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Local \"Dentist\" Center 1, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les \"Dentist\" à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Local \"Dentist\" Hub 2",
+    "category": "\"Dentist\"",
+    "address": "1 Main St, \"Paris\"",
+    "phone": "+33 1 48 69 81",
+    "email": "contact@example-1.com",
+    "website": "https://www.example-1.com",
+    "rating": 4.2,
+    "reviews": 377,
+    "maps_link": "https://maps.google.com/?q=Local+\"Dentist\"+Hub+2",
+    "scraped_at": "2025-12-20 14:40:54",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": false
+    },
+    "priority_score": 20,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche \"Dentist\" à 1 Main St, \"Paris\" et il est impossible de vous contacter en un clic via WhatsApp sur votre site.\n\nJe peux vous aider à installer un bouton de chat WhatsApp pour capturer 3x plus de prospects en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Local \"Dentist\" Hub 2, j'ai vu que il est impossible de vous contacter en un clic via WhatsApp sur votre site. Je peux vous aider à installer un bouton de chat WhatsApp pour capturer 3x plus de prospects. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que il est impossible de vous contacter en un clic via WhatsApp sur votre site.\nVALUE: On aide les \"Dentist\" à installer un bouton de chat WhatsApp pour capturer 3x plus de prospects.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  }
+]

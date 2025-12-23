@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T02:48:43.944105",
+    "total_leads": 20,
+    "valid_leads": 20,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Imperial Chiropractor Solutions 9",
+      "category": "Chiropractor",
+      "address": "29 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 6 53 55 83 23",
+      "email": null,
+      "website": null,
+      "rating": 3.6,
+      "reviews": 421,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 29 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Chiropractor Solutions 9 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Chiropractor Solutions 9, c'est [Votre Nom]. J'appelle les Chiropractor de 29 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Chiropractor à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Atlas Chiropractor Hub 19",
+      "category": "Chiropractor",
+      "address": "33 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 7 98 30 17 20",
+      "email": null,
+      "website": null,
+      "rating": 3.9,
+      "reviews": 73,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 33 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Chiropractor Hub 19 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Chiropractor Hub 19, c'est [Votre Nom]. J'appelle les Chiropractor de 33 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Chiropractor à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Medina Chiropractor Group 1",
+      "category": "Chiropractor",
+      "address": "53 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 7 26 70 78 99",
+      "email": null,
+      "website": null,
+      "rating": 4.7,
+      "reviews": 1,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 50,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 53 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Chiropractor Group 1 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Chiropractor Group 1, c'est [Votre Nom]. J'appelle les Chiropractor de 53 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Chiropractor à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Oasis Chiropractor Experts 2",
+      "category": "Chiropractor",
+      "address": "39 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 7 70 23 93 65",
+      "email": null,
+      "website": "https://example-1156.com",
+      "rating": 3.2,
+      "reviews": 349,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 39 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Chiropractor Experts 2 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Chiropractor Experts 2, c'est [Votre Nom]. J'appelle les Chiropractor de 39 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Chiropractor à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Casablanca Chiropractor Solutions 12",
+      "category": "Chiropractor",
+      "address": "105 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 6 11 44 18 74",
+      "email": "contact@example-11.com",
+      "website": "https://example-11979.com",
+      "rating": 3.0,
+      "reviews": 79,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 105 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Chiropractor Solutions 12 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Chiropractor Solutions 12, c'est [Votre Nom]. J'appelle les Chiropractor de 105 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Chiropractor à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Maghreb Chiropractor Center 7",
+      "category": "Chiropractor",
+      "address": "182 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 6 11 13 83 45",
+      "email": null,
+      "website": null,
+      "rating": 4.6,
+      "reviews": 154,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 182 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Chiropractor Center 7 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Chiropractor Center 7, c'est [Votre Nom]. J'appelle les Chiropractor de 182 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Chiropractor à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Atlas Chiropractor Center 16",
+      "category": "Chiropractor",
+      "address": "196 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 7 67 56 87 14",
+      "email": "contact@example-15.com",
+      "website": "https://example-15119.com",
+      "rating": 4.0,
+      "reviews": 67,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 196 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Chiropractor Center 16 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Chiropractor Center 16, c'est [Votre Nom]. J'appelle les Chiropractor de 196 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Chiropractor à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Atlas Chiropractor Center 4",
+      "category": "Chiropractor",
+      "address": "53 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 5 28 62 44 80",
+      "email": "contact@example-3.com",
+      "website": "https://example-3627.com",
+      "rating": 4.9,
+      "reviews": 150,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 53 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Chiropractor Center 4 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Chiropractor Center 4, c'est [Votre Nom]. J'appelle les Chiropractor de 53 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Chiropractor à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "Medina Chiropractor Solutions 11",
+      "category": "Chiropractor",
+      "address": "92 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 7 21 77 67 27",
+      "email": null,
+      "website": "https://example-10101.com",
+      "rating": 4.6,
+      "reviews": 165,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 92 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Chiropractor Solutions 11 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Chiropractor Solutions 11, c'est [Votre Nom]. J'appelle les Chiropractor de 92 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Chiropractor à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "Oasis Chiropractor Solutions 13",
+      "category": "Chiropractor",
+      "address": "35 Avenue Mohammed V, El Jadida, Morocco",
+      "phone": "+212 6 53 35 80 83",
+      "email": null,
+      "website": "https://example-12330.com",
+      "rating": 4.0,
+      "reviews": 471,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 35 Avenue Mohammed V, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Chiropractor Solutions 13 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Chiropractor Solutions 13, c'est [Votre Nom]. J'appelle les Chiropractor de 35 Avenue Mohammed V, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Chiropractor à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Imperial Chiropractor Hub 18",
+      "category": "Chiropractor",
+      "address": "49 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 6 64 90 32 71",
+      "email": "contact@example-17.com",
+      "website": "https://example-17965.com",
+      "rating": 2.6,
+      "reviews": 271,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 49 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Chiropractor Hub 18 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Chiropractor Hub 18, c'est [Votre Nom]. J'appelle les Chiropractor de 49 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Chiropractor à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Oasis Chiropractor Group 17",
+      "category": "Chiropractor",
+      "address": "82 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 6 48 96 65 18",
+      "email": "contact@example-16.com",
+      "website": "https://example-16643.com",
+      "rating": 2.7,
+      "reviews": 427,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 82 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Chiropractor Group 17 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Chiropractor Group 17, c'est [Votre Nom]. J'appelle les Chiropractor de 82 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Chiropractor à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Casablanca Chiropractor Artisan 20",
+      "category": "Chiropractor",
+      "address": "13 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 6 74 57 87 51",
+      "email": "contact@example-19.com",
+      "website": "https://example-19251.com",
+      "rating": 2.7,
+      "reviews": 252,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 13 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Chiropractor Artisan 20 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Chiropractor Artisan 20, c'est [Votre Nom]. J'appelle les Chiropractor de 13 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Chiropractor à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Sahara Chiropractor Experts 6",
+      "category": "Chiropractor",
+      "address": "110 Rue de la Liberté, El Jadida, Morocco",
+      "phone": "+212 5 77 75 70 19",
+      "email": null,
+      "website": "https://example-5322.com",
+      "rating": 5.0,
+      "reviews": 163,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 110 Rue de la Liberté, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Chiropractor Experts 6 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Chiropractor Experts 6, c'est [Votre Nom]. J'appelle les Chiropractor de 110 Rue de la Liberté, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Chiropractor à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Atlas Chiropractor Hub 8",
+      "category": "Chiropractor",
+      "address": "113 Rue Zerktouni, El Jadida, Morocco",
+      "phone": "+212 7 24 69 26 71",
+      "email": "contact@example-7.com",
+      "website": "https://example-7915.com",
+      "rating": 4.3,
+      "reviews": 452,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 113 Rue Zerktouni, El Jadida, Morocco, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Chiropractor Hub 8 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Chiropractor Hub 8, c'est [Votre Nom]. J'appelle les Chiropractor de 113 Rue Zerktouni, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Chiropractor à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Riad Chiropractor Services 10",
+      "category": "Chiropractor",
+      "address": "67 Boulevard Anfa, El Jadida, Morocco",
+      "phone": "+212 7 99 29 90 95",
+      "email": "contact@example-9.com",
+      "website": "https://example-9834.com",
+      "rating": 4.6,
+      "reviews": 344,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 67 Boulevard Anfa, El Jadida, Morocco, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Chiropractor Services 10 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Chiropractor Services 10, c'est [Votre Nom]. J'appelle les Chiropractor de 67 Boulevard Anfa, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Chiropractor à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "Riad Chiropractor Solutions 14",
+      "category": "Chiropractor",
+      "address": "21 Boulevard Hassan II, El Jadida, Morocco",
+      "phone": "+212 6 35 69 77 51",
+      "email": "contact@example-13.com",
+      "website": "https://example-13682.com",
+      "rating": 4.4,
+      "reviews": 367,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 21 Boulevard Hassan II, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Chiropractor Solutions 14 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Chiropractor Solutions 14, c'est [Votre Nom]. J'appelle les Chiropractor de 21 Boulevard Hassan II, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Chiropractor à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Casablanca Chiropractor Artisan 5",
+      "category": "Chiropractor",
+      "address": "114 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 5 85 63 69 53",
+      "email": null,
+      "website": "https://example-4603.com",
+      "rating": 4.6,
+      "reviews": 130,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 114 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Chiropractor Artisan 5 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Chiropractor Artisan 5, c'est [Votre Nom]. J'appelle les Chiropractor de 114 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Chiropractor à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Maghreb Chiropractor Artisan 15",
+      "category": "Chiropractor",
+      "address": "91 Avenue Allal Ben Abdallah, El Jadida, Morocco",
+      "phone": "+212 6 35 74 46 73",
+      "email": null,
+      "website": "https://example-14698.com",
+      "rating": 4.8,
+      "reviews": 72,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 91 Avenue Allal Ben Abdallah, El Jadida, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Chiropractor Artisan 15 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Chiropractor Artisan 15, c'est [Votre Nom]. J'appelle les Chiropractor de 91 Avenue Allal Ben Abdallah, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Chiropractor à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Casablanca Chiropractor Center 3",
+      "category": "Chiropractor",
+      "address": "100 Avenue des FAR, El Jadida, Morocco",
+      "phone": "+212 5 91 57 90 92",
+      "email": null,
+      "website": "https://example-2710.com",
+      "rating": 4.9,
+      "reviews": 123,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 02:48:43",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 0,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Chiropractor à 100 Avenue des FAR, El Jadida, Morocco, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Chiropractor Center 3 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Chiropractor Center 3, c'est [Votre Nom]. J'appelle les Chiropractor de 100 Avenue des FAR, El Jadida, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Chiropractor à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Chiropractor par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    }
+  ]
+}

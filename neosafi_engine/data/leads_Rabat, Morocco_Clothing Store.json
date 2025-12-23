@@ -1,0 +1,138 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T04:47:52.478488",
+    "total_leads": 4,
+    "valid_leads": 4,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Tiyya Shop Beauty",
+      "category": "Clothing Store",
+      "address": "Tiyya Shop Beauty, Avenue Al Arz شارع الأرز, Riad, Arrondissement Agdal-Riyad مقاطعة أكدال الرياض, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10100, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:47:52",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Clothing Store à Tiyya Shop Beauty, Avenue Al Arz شارع الأرز, Riad, Arrondissement Agdal-Riyad مقاطعة أكدال الرياض, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10100, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Tiyya Shop Beauty 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Tiyya Shop Beauty, c'est [Votre Nom]. J'appelle les Clothing Store de Tiyya Shop Beauty, Avenue Al Arz شارع الأرز, Riad, Arrondissement Agdal-Riyad مقاطعة أكدال الرياض, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10100, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Clothing Store à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Clothing Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Let's Shop",
+      "category": "Clothing Store",
+      "address": "Let's Shop, Avenue de Michlifen شارع مشليفن, Agdal, Arrondissement Agdal-Riyad مقاطعة أكدال الرياض, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10106, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:47:52",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Clothing Store à Let's Shop, Avenue de Michlifen شارع مشليفن, Agdal, Arrondissement Agdal-Riyad مقاطعة أكدال الرياض, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10106, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Let's Shop 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Let's Shop, c'est [Votre Nom]. J'appelle les Clothing Store de Let's Shop, Avenue de Michlifen شارع مشليفن, Agdal, Arrondissement Agdal-Riyad مقاطعة أكدال الرياض, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10106, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Clothing Store à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Clothing Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Cake Shop",
+      "category": "Clothing Store",
+      "address": "Cake Shop, Medina Street, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10042, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:47:52",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Clothing Store à Cake Shop, Medina Street, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10042, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Cake Shop 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Cake Shop, c'est [Votre Nom]. J'appelle les Clothing Store de Cake Shop, Medina Street, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10042, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Clothing Store à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Clothing Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Games Shop",
+      "category": "Clothing Store",
+      "address": "Games Shop, Rue Al Adarissa زنقة الأدارسة, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10042, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:47:52",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Clothing Store à Games Shop, Rue Al Adarissa زنقة الأدارسة, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10042, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Games Shop 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Games Shop, c'est [Votre Nom]. J'appelle les Clothing Store de Games Shop, Rue Al Adarissa زنقة الأدارسة, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10042, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Clothing Store à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Clothing Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    }
+  ]
+}

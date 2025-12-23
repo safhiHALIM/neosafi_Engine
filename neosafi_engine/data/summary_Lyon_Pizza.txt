@@ -1,0 +1,71 @@
+================================================================================
+NEOSAFI ENGINE - LEADS SUMMARY
+================================================================================
+
+Generated: 2025-12-20 16:51:01
+Total Leads: 2
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #1: Top "Pizza" Solutions 2
+────────────────────────────────────────────────────────────────────────────────
+Category: "Pizza"
+Address: 46 Main St, "Lyon"
+Phone: +33 1 80 65 41
+Website: https://www.example-1.com
+Rating: 4.8/5
+Reviews: 475
+
+IDENTIFIED NEEDS:
+  • no_whatsapp
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: no_whatsapp
+  Pain Point: vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré
+  Solution: installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des "Pizza" à 46 Main St, "Lyon", j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.
+
+En tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #2: Local "Pizza" Group 1
+────────────────────────────────────────────────────────────────────────────────
+Category: "Pizza"
+Address: 80 Main St, "Lyon"
+Phone: +33 1 55 13 48
+Website: https://www.example-0.com
+Rating: 4.7/5
+Reviews: 200
+
+IDENTIFIED NEEDS:
+
+PRIMARY OPPORTUNITY:
+  Need: generic
+  Pain Point: votre présence digitale pourrait être optimisée
+  Solution: améliorer votre stratégie de visibilité locale
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des "Pizza" à 80 Main St, "Lyon", j'ai remarqué que votre présence digitale pourrait être optimisée.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+================================================================================
+END OF REPORT
+================================================================================

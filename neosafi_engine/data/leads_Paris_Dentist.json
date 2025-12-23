@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Local Dentist Hub 4",
+    "category": "Dentist",
+    "address": "79 Main St, Paris",
+    "phone": "+33 1 71 36 44",
+    "email": "contact@example-3.com",
+    "website": "https://www.example-3.com",
+    "rating": 5.0,
+    "reviews": 259,
+    "maps_link": "https://maps.google.com/?q=Local+Dentist+Hub+4",
+    "scraped_at": "2025-12-20 16:27:10",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": true,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 60,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 79 Main St, Paris et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Local Dentist Hub 4, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Best Dentist Center 1",
+    "category": "Dentist",
+    "address": "61 Main St, Paris",
+    "phone": "+33 1 69 30 54",
+    "email": null,
+    "website": "https://www.example-0.com",
+    "rating": 4.2,
+    "reviews": 265,
+    "maps_link": "https://maps.google.com/?q=Best+Dentist+Center+1",
+    "scraped_at": "2025-12-20 16:27:10",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 50,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 61 Main St, Paris et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Best Dentist Center 1, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "City Dentist Center 3",
+    "category": "Dentist",
+    "address": "44 Main St, Paris",
+    "phone": "+33 1 93 86 66",
+    "email": null,
+    "website": null,
+    "rating": 4.9,
+    "reviews": 377,
+    "maps_link": "https://maps.google.com/?q=City+Dentist+Center+3",
+    "scraped_at": "2025-12-20 16:27:10",
+    "needs_profile": {
+      "no_website": true,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": false
+    },
+    "priority_score": 50,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 44 Main St, Paris et j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients.\n\nJe peux vous aider à créer un site moderne et rassurant qui augmente vos réservations en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour City Dentist Center 3, j'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients. Je peux vous aider à créer un site moderne et rassurant qui augmente vos réservations. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients.\nVALUE: On aide les Dentist à créer un site moderne et rassurant qui augmente vos réservations.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Top Dentist Hub 5",
+    "category": "Dentist",
+    "address": "21 Main St, Paris",
+    "phone": "+33 1 14 28 72",
+    "email": "contact@example-4.com",
+    "website": "https://www.example-4.com",
+    "rating": 5.0,
+    "reviews": 457,
+    "maps_link": "https://maps.google.com/?q=Top+Dentist+Hub+5",
+    "scraped_at": "2025-12-20 16:27:10",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 50,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 21 Main St, Paris et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Top Dentist Hub 5, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Best Dentist Center 2",
+    "category": "Dentist",
+    "address": "48 Main St, Paris",
+    "phone": "+33 1 62 92 18",
+    "email": "contact@example-1.com",
+    "website": "https://www.example-1.com",
+    "rating": 4.0,
+    "reviews": 191,
+    "maps_link": "https://maps.google.com/?q=Best+Dentist+Center+2",
+    "scraped_at": "2025-12-20 16:27:10",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": false
+    },
+    "priority_score": 40,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 48 Main St, Paris et j'ai vu que votre note Google est de 4.0/5, ce qui impacte votre visibilité.\n\nJe peux vous aider à remonter votre note moyenne grâce à un système de gestion d'avis automatisé en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Best Dentist Center 2, j'ai vu que j'ai vu que votre note Google est de 4.0/5, ce qui impacte votre visibilité. Je peux vous aider à remonter votre note moyenne grâce à un système de gestion d'avis automatisé. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai vu que votre note Google est de 4.0/5, ce qui impacte votre visibilité.\nVALUE: On aide les Dentist à remonter votre note moyenne grâce à un système de gestion d'avis automatisé.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  }
+]

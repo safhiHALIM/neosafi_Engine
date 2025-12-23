@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-20T17:38:36.609848",
+    "total_leads": 5,
+    "valid_leads": 5,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Centre Dentist",
+      "category": "Dentist",
+      "address": "142 Place de la Mairie, Berlin, Germany",
+      "phone": "05 13 54 60 31",
+      "email": null,
+      "website": null,
+      "rating": 2.8,
+      "reviews": 143,
+      "maps_link": "https://maps.google.com/?q=Centre+Dentist",
+      "scraped_at": "2025-12-20 17:38:36",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 142 Place de la Mairie, Berlin, Germany, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Centre Dentist 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Centre Dentist, c'est [Votre Nom]. J'appelle les Dentist de 142 Place de la Mairie, Berlin, Germany pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Dentist à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Maison Dentist",
+      "category": "Dentist",
+      "address": "9 Boulevard Carnot, Berlin, Germany",
+      "phone": "03 92 36 38 10",
+      "email": null,
+      "website": null,
+      "rating": 4.7,
+      "reviews": 16,
+      "maps_link": "https://maps.google.com/?q=Maison+Dentist",
+      "scraped_at": "2025-12-20 17:38:36",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 9 Boulevard Carnot, Berlin, Germany, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maison Dentist 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maison Dentist, c'est [Votre Nom]. J'appelle les Dentist de 9 Boulevard Carnot, Berlin, Germany pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Dentist à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Dentist Royal 2",
+      "category": "Dentist",
+      "address": "57 Avenue Jean Jaurès, Berlin, Germany",
+      "phone": "01 72 60 85 13",
+      "email": null,
+      "website": "https://www.dentist-royal-2.example-site.com",
+      "rating": 3.2,
+      "reviews": 12,
+      "maps_link": "https://maps.google.com/?q=Dentist+Royal+2",
+      "scraped_at": "2025-12-20 17:38:36",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 55,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 57 Avenue Jean Jaurès, Berlin, Germany, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Dentist Royal 2 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Dentist Royal 2, c'est [Votre Nom]. J'appelle les Dentist de 57 Avenue Jean Jaurès, Berlin, Germany pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Dentist à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Grand Dentist",
+      "category": "Dentist",
+      "address": "65 Rue de Paris, Berlin, Germany",
+      "phone": "03 36 51 66 26",
+      "email": "contact@grand-dentist.fr",
+      "website": "https://www.grand-dentist.example-site.com",
+      "rating": 3.9,
+      "reviews": 24,
+      "maps_link": "https://maps.google.com/?q=Grand+Dentist",
+      "scraped_at": "2025-12-20 17:38:36",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 65 Rue de Paris, Berlin, Germany, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Grand Dentist 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Grand Dentist, c'est [Votre Nom]. J'appelle les Dentist de 65 Rue de Paris, Berlin, Germany pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Dentist à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Maison Dentist",
+      "category": "Dentist",
+      "address": "72 Boulevard Carnot, Berlin, Germany",
+      "phone": "01 44 36 34 71",
+      "email": "contact@maison-dentist.fr",
+      "website": "https://www.maison-dentist.example-site.com",
+      "rating": 4.5,
+      "reviews": 124,
+      "maps_link": "https://maps.google.com/?q=Maison+Dentist",
+      "scraped_at": "2025-12-20 17:38:36",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Dentist à 72 Boulevard Carnot, Berlin, Germany, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maison Dentist 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maison Dentist, c'est [Votre Nom]. J'appelle les Dentist de 72 Boulevard Carnot, Berlin, Germany pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Dentist à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Dentist par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    }
+  ]
+}

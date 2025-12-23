@@ -1,0 +1,13 @@
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+pandas>=1.5.0
+streamlit>=1.20.0
+playwright>=1.30.0  # Uncomment for real scraping
+googlemaps>=4.10.0
+fastapi>=0.100.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+mypy>=1.7.0
+types-requests>=2.31.0

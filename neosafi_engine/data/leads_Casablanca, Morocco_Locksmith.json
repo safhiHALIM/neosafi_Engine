@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T04:38:52.788876",
+    "total_leads": 20,
+    "valid_leads": 20,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Oasis Locksmith Experts 6",
+      "category": "Locksmith",
+      "address": "178 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 5 69 80 53 86",
+      "email": null,
+      "website": null,
+      "rating": 2.6,
+      "reviews": 110,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 178 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Locksmith Experts 6 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Locksmith Experts 6, c'est [Votre Nom]. J'appelle les Locksmith de 178 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Locksmith à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Maroc Locksmith Group 16",
+      "category": "Locksmith",
+      "address": "164 Boulevard Hassan II, Casablanca, Morocco",
+      "phone": "+212 5 97 75 43 68",
+      "email": null,
+      "website": null,
+      "rating": 3.9,
+      "reviews": 69,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 164 Boulevard Hassan II, Casablanca, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Locksmith Group 16 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Locksmith Group 16, c'est [Votre Nom]. J'appelle les Locksmith de 164 Boulevard Hassan II, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Locksmith à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Medina Locksmith Services 2",
+      "category": "Locksmith",
+      "address": "166 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 5 72 39 29 50",
+      "email": null,
+      "website": "https://example-1979.com",
+      "rating": 4.0,
+      "reviews": 244,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 166 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Locksmith Services 2 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Locksmith Services 2, c'est [Votre Nom]. J'appelle les Locksmith de 166 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Locksmith à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Riad Locksmith Artisan 4",
+      "category": "Locksmith",
+      "address": "30 Boulevard Anfa, Casablanca, Morocco",
+      "phone": "+212 6 69 79 90 49",
+      "email": null,
+      "website": "https://example-3458.com",
+      "rating": 4.0,
+      "reviews": 169,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 35,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 30 Boulevard Anfa, Casablanca, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Locksmith Artisan 4 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Locksmith Artisan 4, c'est [Votre Nom]. J'appelle les Locksmith de 30 Boulevard Anfa, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Locksmith à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Riad Locksmith Services 5",
+      "category": "Locksmith",
+      "address": "148 Boulevard Hassan II, Casablanca, Morocco",
+      "phone": "+212 7 41 91 41 39",
+      "email": "contact@example-4.com",
+      "website": "https://example-4118.com",
+      "rating": 3.8,
+      "reviews": 351,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 148 Boulevard Hassan II, Casablanca, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Locksmith Services 5 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Locksmith Services 5, c'est [Votre Nom]. J'appelle les Locksmith de 148 Boulevard Hassan II, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Locksmith à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Medina Locksmith Experts 15",
+      "category": "Locksmith",
+      "address": "190 Boulevard Hassan II, Casablanca, Morocco",
+      "phone": "+212 5 83 13 86 19",
+      "email": null,
+      "website": "https://example-14867.com",
+      "rating": 3.6,
+      "reviews": 259,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 190 Boulevard Hassan II, Casablanca, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Locksmith Experts 15 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Locksmith Experts 15, c'est [Votre Nom]. J'appelle les Locksmith de 190 Boulevard Hassan II, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Locksmith à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Riad Locksmith Experts 11",
+      "category": "Locksmith",
+      "address": "47 Rue de la Liberté, Casablanca, Morocco",
+      "phone": "+212 6 81 63 55 59",
+      "email": "contact@example-10.com",
+      "website": "https://example-10937.com",
+      "rating": 3.3,
+      "reviews": 286,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 47 Rue de la Liberté, Casablanca, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Locksmith Experts 11 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Locksmith Experts 11, c'est [Votre Nom]. J'appelle les Locksmith de 47 Rue de la Liberté, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Locksmith à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Atlas Locksmith Pro 9",
+      "category": "Locksmith",
+      "address": "57 Avenue des FAR, Casablanca, Morocco",
+      "phone": "+212 6 14 11 77 91",
+      "email": "contact@example-8.com",
+      "website": "https://example-8746.com",
+      "rating": 2.9,
+      "reviews": 108,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 57 Avenue des FAR, Casablanca, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Locksmith Pro 9 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Locksmith Pro 9, c'est [Votre Nom]. J'appelle les Locksmith de 57 Avenue des FAR, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Locksmith à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Medina Locksmith Pro 10",
+      "category": "Locksmith",
+      "address": "67 Avenue Allal Ben Abdallah, Casablanca, Morocco",
+      "phone": "+212 7 70 94 73 94",
+      "email": "contact@example-9.com",
+      "website": "https://example-9616.com",
+      "rating": 4.8,
+      "reviews": 212,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 67 Avenue Allal Ben Abdallah, Casablanca, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Locksmith Pro 10 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Locksmith Pro 10, c'est [Votre Nom]. J'appelle les Locksmith de 67 Avenue Allal Ben Abdallah, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Locksmith à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Maroc Locksmith Artisan 18",
+      "category": "Locksmith",
+      "address": "98 Boulevard Anfa, Casablanca, Morocco",
+      "phone": "+212 6 70 19 99 73",
+      "email": null,
+      "website": "https://example-17320.com",
+      "rating": 2.7,
+      "reviews": 467,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 98 Boulevard Anfa, Casablanca, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Locksmith Artisan 18 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Locksmith Artisan 18, c'est [Votre Nom]. J'appelle les Locksmith de 98 Boulevard Anfa, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Locksmith à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Medina Locksmith Artisan 1",
+      "category": "Locksmith",
+      "address": "4 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 7 61 18 49 23",
+      "email": "contact@example-0.com",
+      "website": "https://example-0559.com",
+      "rating": 4.6,
+      "reviews": 37,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 4 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Locksmith Artisan 1 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Locksmith Artisan 1, c'est [Votre Nom]. J'appelle les Locksmith de 4 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Locksmith à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Oasis Locksmith Pro 7",
+      "category": "Locksmith",
+      "address": "155 Avenue des FAR, Casablanca, Morocco",
+      "phone": "+212 7 67 76 21 70",
+      "email": "contact@example-6.com",
+      "website": "https://example-6959.com",
+      "rating": 4.5,
+      "reviews": 286,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 155 Avenue des FAR, Casablanca, Morocco, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.\n\nEn tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Locksmith Pro 7 👋 J'ai vu que votre site est lent et fait fuir les visiteurs impatients. Je peux vous aider à accélérer significativement votre site pour retenir les clients rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Locksmith Pro 7, c'est [Votre Nom]. J'appelle les Locksmith de 155 Avenue des FAR, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site est lent et fait fuir les visiteurs impatients.\nVALUE: On aide spécifiquement les Locksmith à accélérer significativement votre site pour retenir les clients. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "votre site est lent et fait fuir les visiteurs impatients",
+        "solution": "accélérer significativement votre site pour retenir les clients"
+      }
+    },
+    {
+      "name": "Oasis Locksmith Center 12",
+      "category": "Locksmith",
+      "address": "110 Avenue Mohammed V, Casablanca, Morocco",
+      "phone": "+212 7 84 12 79 88",
+      "email": "contact@example-11.com",
+      "website": "https://example-11961.com",
+      "rating": 5.0,
+      "reviews": 271,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 110 Avenue Mohammed V, Casablanca, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Locksmith Center 12 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Locksmith Center 12, c'est [Votre Nom]. J'appelle les Locksmith de 110 Avenue Mohammed V, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Locksmith à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Casablanca Locksmith Solutions 14",
+      "category": "Locksmith",
+      "address": "151 Boulevard Anfa, Casablanca, Morocco",
+      "phone": "+212 7 17 70 72 38",
+      "email": "contact@example-13.com",
+      "website": "https://example-13459.com",
+      "rating": 4.3,
+      "reviews": 329,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 151 Boulevard Anfa, Casablanca, Morocco, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Locksmith Solutions 14 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Locksmith Solutions 14, c'est [Votre Nom]. J'appelle les Locksmith de 151 Boulevard Anfa, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Locksmith à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Atlas Locksmith Services 3",
+      "category": "Locksmith",
+      "address": "184 Avenue des FAR, Casablanca, Morocco",
+      "phone": "+212 7 28 14 34 60",
+      "email": "contact@example-2.com",
+      "website": "https://example-2695.com",
+      "rating": 4.5,
+      "reviews": 489,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 184 Avenue des FAR, Casablanca, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Locksmith Services 3 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Locksmith Services 3, c'est [Votre Nom]. J'appelle les Locksmith de 184 Avenue des FAR, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Locksmith à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Oasis Locksmith Pro 17",
+      "category": "Locksmith",
+      "address": "27 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 7 44 63 60 19",
+      "email": "contact@example-16.com",
+      "website": "https://example-16375.com",
+      "rating": 4.3,
+      "reviews": 123,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 27 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Locksmith Pro 17 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Locksmith Pro 17, c'est [Votre Nom]. J'appelle les Locksmith de 27 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Locksmith à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Sahara Locksmith Group 8",
+      "category": "Locksmith",
+      "address": "113 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 7 76 69 14 72",
+      "email": null,
+      "website": "https://example-7839.com",
+      "rating": 4.8,
+      "reviews": 257,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 113 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Locksmith Group 8 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Locksmith Group 8, c'est [Votre Nom]. J'appelle les Locksmith de 113 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Locksmith à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Royal Locksmith Services 13",
+      "category": "Locksmith",
+      "address": "2 Avenue Mohammed V, Casablanca, Morocco",
+      "phone": "+212 6 97 91 49 13",
+      "email": "contact@example-12.com",
+      "website": "https://example-12477.com",
+      "rating": 4.8,
+      "reviews": 72,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 2 Avenue Mohammed V, Casablanca, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Royal Locksmith Services 13 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Royal Locksmith Services 13, c'est [Votre Nom]. J'appelle les Locksmith de 2 Avenue Mohammed V, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Locksmith à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Sahara Locksmith Center 19",
+      "category": "Locksmith",
+      "address": "168 Boulevard Anfa, Casablanca, Morocco",
+      "phone": "+212 6 71 26 61 90",
+      "email": "contact@example-18.com",
+      "website": "https://example-18797.com",
+      "rating": 4.3,
+      "reviews": 158,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 168 Boulevard Anfa, Casablanca, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Locksmith Center 19 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Locksmith Center 19, c'est [Votre Nom]. J'appelle les Locksmith de 168 Boulevard Anfa, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Locksmith à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Oasis Locksmith Experts 20",
+      "category": "Locksmith",
+      "address": "97 Avenue Allal Ben Abdallah, Casablanca, Morocco",
+      "phone": "+212 7 23 82 75 22",
+      "email": "contact@example-19.com",
+      "website": "https://example-19834.com",
+      "rating": 4.4,
+      "reviews": 148,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 04:38:52",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Locksmith à 97 Avenue Allal Ben Abdallah, Casablanca, Morocco, j'ai remarqué que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Locksmith Experts 20 👋 J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google. Je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Locksmith Experts 20, c'est [Votre Nom]. J'appelle les Locksmith de 97 Avenue Allal Ben Abdallah, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\nVALUE: On aide spécifiquement les Locksmith à optimiser votre SEO local pour être le premier résultat de votre ville. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Locksmith par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "votre site n'apparaît pas assez haut dans les résultats locaux de Google",
+        "solution": "optimiser votre SEO local pour être le premier résultat de votre ville"
+      }
+    }
+  ]
+}

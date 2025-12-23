@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-20T17:29:52.378029",
+    "total_leads": 2,
+    "valid_leads": 2,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "",
+      "category": "Restaurant",
+      "address": "Lyon",
+      "phone": null,
+      "website": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/place/FLUNCH+LYON+ST+PRIEST/@45.7620426,4.8204232,14z/data=!4m9!1m2!2m1!1sRestaurant+in+Lyon!3m5!1s0x47f4c39019b66e5b:0xe605e0ba11d729d9!8m2!3d45.720536!4d4.928124!16s%2Fg%2F1v62g_sl?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA3M0gBUAM%3D",
+      "scraped_at": "2025-12-20 17:29:50",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à Lyon, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour  👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour , c'est [Votre Nom]. J'appelle les Restaurant de Lyon pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Restaurant à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Agastache Restaurant Lyon",
+      "category": "Restaurant",
+      "address": "Lyon",
+      "phone": null,
+      "website": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/place/FLUNCH+LYON+ST+PRIEST/@45.7620426,4.8204232,14z/data=!4m9!1m2!2m1!1sRestaurant+in+Lyon!3m5!1s0x47f4c39019b66e5b:0xe605e0ba11d729d9!8m2!3d45.720536!4d4.928124!16s%2Fg%2F1v62g_sl?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA3M0gBUAM%3D",
+      "scraped_at": "2025-12-20 17:29:51",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à Lyon, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Agastache Restaurant Lyon 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Agastache Restaurant Lyon, c'est [Votre Nom]. J'appelle les Restaurant de Lyon pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Restaurant à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    }
+  ]
+}

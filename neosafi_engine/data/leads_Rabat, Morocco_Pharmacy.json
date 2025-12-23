@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T04:48:36.966457",
+    "total_leads": 5,
+    "valid_leads": 5,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Pharmacie de Rabat",
+      "category": "Pharmacy",
+      "address": "Pharmacie de Rabat, Rue Mali زنقة مالي, Océan ⵍⵎⵓⵃⵉⵟ المحيط, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10060, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:48:36",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Pharmacy à Pharmacie de Rabat, Rue Mali زنقة مالي, Océan ⵍⵎⵓⵃⵉⵟ المحيط, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10060, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pharmacie de Rabat 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pharmacie de Rabat, c'est [Votre Nom]. J'appelle les Pharmacy de Pharmacie de Rabat, Rue Mali زنقة مالي, Océan ⵍⵎⵓⵃⵉⵟ المحيط, Arrondissement Hassan مقاطعة حسان, Rabat, باشوية الرباط, Rabat Prefecture, Rabat-Salé-Kénitra, 10060, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Pharmacy à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Pharmacy par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Pharmacie Route de Rabat",
+      "category": "Pharmacy",
+      "address": "Pharmacie Route de Rabat, Route Continentale, Aïn Sebaâ, Préfecture d'arrondissements d'Aïn Sebaâ-Hay Mohammadi عمالة مقاطعات عين السبع الحي المحمدي, Casablanca, Pachalik de Casablanca باشوية الدار البيضاء, Prefecture of Casablanca, Casablanca-Settat, 20600, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:48:36",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Pharmacy à Pharmacie Route de Rabat, Route Continentale, Aïn Sebaâ, Préfecture d'arrondissements d'Aïn Sebaâ-Hay Mohammadi عمالة مقاطعات عين السبع الحي المحمدي, Casablanca, Pachalik de Casablanca باشوية الدار البيضاء, Prefecture of Casablanca, Casablanca-Settat, 20600, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pharmacie Route de Rabat 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pharmacie Route de Rabat, c'est [Votre Nom]. J'appelle les Pharmacy de Pharmacie Route de Rabat, Route Continentale, Aïn Sebaâ, Préfecture d'arrondissements d'Aïn Sebaâ-Hay Mohammadi عمالة مقاطعات عين السبع الحي المحمدي, Casablanca, Pachalik de Casablanca باشوية الدار البيضاء, Prefecture of Casablanca, Casablanca-Settat, 20600, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Pharmacy à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Pharmacy par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Pharmacie Route de Rabat صيدلية طريق الرباط",
+      "category": "Pharmacy",
+      "address": "Pharmacie Route de Rabat صيدلية طريق الرباط, Avenue des Forces Armées Royales شارع الجيش الملكي, Boukhalef, arrondissement de Tanger-Medina طنجة المدينة, Tangier, Pachalik de Tanger باشوية طنجة, Prefecture of Tangier - Assilah, Tangier-Tetouan-Al Hoceima, 90000, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:48:36",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Pharmacy à Pharmacie Route de Rabat صيدلية طريق الرباط, Avenue des Forces Armées Royales شارع الجيش الملكي, Boukhalef, arrondissement de Tanger-Medina طنجة المدينة, Tangier, Pachalik de Tanger باشوية طنجة, Prefecture of Tangier - Assilah, Tangier-Tetouan-Al Hoceima, 90000, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pharmacie Route de Rabat صيدلية طريق الرباط 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pharmacie Route de Rabat صيدلية طريق الرباط, c'est [Votre Nom]. J'appelle les Pharmacy de Pharmacie Route de Rabat صيدلية طريق الرباط, Avenue des Forces Armées Royales شارع الجيش الملكي, Boukhalef, arrondissement de Tanger-Medina طنجة المدينة, Tangier, Pachalik de Tanger باشوية طنجة, Prefecture of Tangier - Assilah, Tangier-Tetouan-Al Hoceima, 90000, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Pharmacy à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Pharmacy par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Pharmacie Rabat",
+      "category": "Pharmacy",
+      "address": "Pharmacie Rabat, Avenue Ribat, Beni Mellal, Pachalik de Beni Mellal, Beni Mellal Province, Béni Mellal-Khénifra, 23000, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:48:36",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Pharmacy à Pharmacie Rabat, Avenue Ribat, Beni Mellal, Pachalik de Beni Mellal, Beni Mellal Province, Béni Mellal-Khénifra, 23000, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pharmacie Rabat 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pharmacie Rabat, c'est [Votre Nom]. J'appelle les Pharmacy de Pharmacie Rabat, Avenue Ribat, Beni Mellal, Pachalik de Beni Mellal, Beni Mellal Province, Béni Mellal-Khénifra, 23000, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Pharmacy à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Pharmacy par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Pharmacie Route Rabat صيدلية طريق الرباط",
+      "category": "Pharmacy",
+      "address": "Pharmacie Route Rabat صيدلية طريق الرباط, RN25, وادي زم, Oued Zem, Pachalik d'Oued Zem باشوية وادي زم, Khouribga Province, Béni Mellal-Khénifra, 25350, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:48:36",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Pharmacy à Pharmacie Route Rabat صيدلية طريق الرباط, RN25, وادي زم, Oued Zem, Pachalik d'Oued Zem باشوية وادي زم, Khouribga Province, Béni Mellal-Khénifra, 25350, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pharmacie Route Rabat صيدلية طريق الرباط 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pharmacie Route Rabat صيدلية طريق الرباط, c'est [Votre Nom]. J'appelle les Pharmacy de Pharmacie Route Rabat صيدلية طريق الرباط, RN25, وادي زم, Oued Zem, Pachalik d'Oued Zem باشوية وادي زم, Khouribga Province, Béni Mellal-Khénifra, 25350, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Pharmacy à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Pharmacy par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    }
+  ]
+}

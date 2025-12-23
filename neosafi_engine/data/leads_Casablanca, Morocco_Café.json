@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T05:05:12.198862",
+    "total_leads": 2,
+    "valid_leads": 2,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Cafe Casablanca",
+      "category": "Café",
+      "address": "Cafe Casablanca, Avenue Mohamed V شارع محمد الخامس, Kenitra, Bab Fès, Kenitra, Pachalik de Kenitra باشوية القنيطرة, Kénitra Province, 14015, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 05:05:12",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Café à Cafe Casablanca, Avenue Mohamed V شارع محمد الخامس, Kenitra, Bab Fès, Kenitra, Pachalik de Kenitra باشوية القنيطرة, Kénitra Province, 14015, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Cafe Casablanca 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Cafe Casablanca, c'est [Votre Nom]. J'appelle les Café de Cafe Casablanca, Avenue Mohamed V شارع محمد الخامس, Kenitra, Bab Fès, Kenitra, Pachalik de Kenitra باشوية القنيطرة, Kénitra Province, 14015, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Café à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Café par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Café Casablanca",
+      "category": "Café",
+      "address": "Café Casablanca, Avenue Mohammed Zerktouni, Quartier Essmaâla حي السماعلة, Settat, Pachalik de Settat باشوية سطات, Settat Province, Casablanca-Settat, 26000, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 05:05:12",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Café à Café Casablanca, Avenue Mohammed Zerktouni, Quartier Essmaâla حي السماعلة, Settat, Pachalik de Settat باشوية سطات, Settat Province, Casablanca-Settat, 26000, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Café Casablanca 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Café Casablanca, c'est [Votre Nom]. J'appelle les Café de Café Casablanca, Avenue Mohammed Zerktouni, Quartier Essmaâla حي السماعلة, Settat, Pachalik de Settat باشوية سطات, Settat Province, Casablanca-Settat, 26000, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Café à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Café par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    }
+  ]
+}

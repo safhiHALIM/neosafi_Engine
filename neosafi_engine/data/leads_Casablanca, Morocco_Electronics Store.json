@@ -1,0 +1,444 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T05:18:31.537009",
+    "total_leads": 14,
+    "valid_leads": 14,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Oasis Electronics Store Center 8",
+      "category": "Electronics Store",
+      "address": "119 Boulevard Anfa, Casablanca, Morocco",
+      "phone": "+212 7 23 89 70 29",
+      "email": null,
+      "website": null,
+      "rating": 2.5,
+      "reviews": 226,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 60,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 119 Boulevard Anfa, Casablanca, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Electronics Store Center 8 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Electronics Store Center 8, c'est [Votre Nom]. J'appelle les Electronics Store de 119 Boulevard Anfa, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Electronics Store à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Medina Electronics Store Services 14",
+      "category": "Electronics Store",
+      "address": "23 Avenue Mohammed V, Casablanca, Morocco",
+      "phone": "+212 7 76 48 31 63",
+      "email": "contact@example-13.com",
+      "website": "https://example-13692.com",
+      "rating": 2.8,
+      "reviews": 149,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 45,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 23 Avenue Mohammed V, Casablanca, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Electronics Store Services 14 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Electronics Store Services 14, c'est [Votre Nom]. J'appelle les Electronics Store de 23 Avenue Mohammed V, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Electronics Store à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Maghreb Electronics Store Artisan 1",
+      "category": "Electronics Store",
+      "address": "66 Avenue des FAR, Casablanca, Morocco",
+      "phone": "+212 7 75 55 41 17",
+      "email": "contact@example-0.com",
+      "website": "https://example-0243.com",
+      "rating": 3.4,
+      "reviews": 30,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 66 Avenue des FAR, Casablanca, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Electronics Store Artisan 1 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Electronics Store Artisan 1, c'est [Votre Nom]. J'appelle les Electronics Store de 66 Avenue des FAR, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Electronics Store à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Maroc Electronics Store Pro 5",
+      "category": "Electronics Store",
+      "address": "134 Avenue Allal Ben Abdallah, Casablanca, Morocco",
+      "phone": "+212 7 54 19 40 63",
+      "email": null,
+      "website": null,
+      "rating": 4.4,
+      "reviews": 224,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 134 Avenue Allal Ben Abdallah, Casablanca, Morocco, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maroc Electronics Store Pro 5 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maroc Electronics Store Pro 5, c'est [Votre Nom]. J'appelle les Electronics Store de 134 Avenue Allal Ben Abdallah, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Electronics Store à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Maghreb Electronics Store Services 9",
+      "category": "Electronics Store",
+      "address": "75 Avenue Allal Ben Abdallah, Casablanca, Morocco",
+      "phone": "+212 7 70 13 95 73",
+      "email": null,
+      "website": "https://example-8139.com",
+      "rating": 3.5,
+      "reviews": 447,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 40,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 75 Avenue Allal Ben Abdallah, Casablanca, Morocco, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Electronics Store Services 9 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Electronics Store Services 9, c'est [Votre Nom]. J'appelle les Electronics Store de 75 Avenue Allal Ben Abdallah, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Electronics Store à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    },
+    {
+      "name": "Oasis Electronics Store Solutions 11",
+      "category": "Electronics Store",
+      "address": "120 Boulevard Hassan II, Casablanca, Morocco",
+      "phone": "+212 7 71 98 11 60",
+      "email": "contact@example-10.com",
+      "website": "https://example-10900.com",
+      "rating": 3.3,
+      "reviews": 353,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 120 Boulevard Hassan II, Casablanca, Morocco, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Oasis Electronics Store Solutions 11 👋 J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux. Je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Oasis Electronics Store Solutions 11, c'est [Votre Nom]. J'appelle les Electronics Store de 120 Boulevard Hassan II, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que une faible moyenne vous handicape face à vos concurrents locaux.\nVALUE: On aide spécifiquement les Electronics Store à améliorer systématiquement vos avis clients et votre crédibilité. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "une faible moyenne vous handicape face à vos concurrents locaux",
+        "solution": "améliorer systématiquement vos avis clients et votre crédibilité"
+      }
+    },
+    {
+      "name": "Royal Electronics Store Solutions 4",
+      "category": "Electronics Store",
+      "address": "97 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 5 99 86 66 38",
+      "email": "contact@example-3.com",
+      "website": "https://example-3917.com",
+      "rating": 4.2,
+      "reviews": 23,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 97 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Royal Electronics Store Solutions 4 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Royal Electronics Store Solutions 4, c'est [Votre Nom]. J'appelle les Electronics Store de 97 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Electronics Store à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Imperial Electronics Store Group 13",
+      "category": "Electronics Store",
+      "address": "141 Boulevard Anfa, Casablanca, Morocco",
+      "phone": "+212 7 82 26 99 92",
+      "email": "contact@example-12.com",
+      "website": "https://example-12214.com",
+      "rating": 4.5,
+      "reviews": 89,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 20,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 141 Boulevard Anfa, Casablanca, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Electronics Store Group 13 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Electronics Store Group 13, c'est [Votre Nom]. J'appelle les Electronics Store de 141 Boulevard Anfa, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Electronics Store à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Atlas Electronics Store Pro 6",
+      "category": "Electronics Store",
+      "address": "163 Avenue des FAR, Casablanca, Morocco",
+      "phone": "+212 5 33 97 17 54",
+      "email": "contact@example-5.com",
+      "website": "https://example-5690.com",
+      "rating": 4.4,
+      "reviews": 58,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 163 Avenue des FAR, Casablanca, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Electronics Store Pro 6 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Electronics Store Pro 6, c'est [Votre Nom]. J'appelle les Electronics Store de 163 Avenue des FAR, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Electronics Store à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Riad Electronics Store Center 10",
+      "category": "Electronics Store",
+      "address": "190 Avenue des FAR, Casablanca, Morocco",
+      "phone": "+212 6 52 48 87 41",
+      "email": null,
+      "website": "https://example-9433.com",
+      "rating": 4.9,
+      "reviews": 156,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 10,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 190 Avenue des FAR, Casablanca, Morocco, j'ai remarqué que vous manquez des opportunités de vente par le canal le plus utilisé.\n\nEn tant que spécialiste du digital local, je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Electronics Store Center 10 👋 J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé. Je peux vous aider à ajouter une ligne de communication WhatsApp directe et instantanée rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Electronics Store Center 10, c'est [Votre Nom]. J'appelle les Electronics Store de 190 Avenue des FAR, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous manquez des opportunités de vente par le canal le plus utilisé.\nVALUE: On aide spécifiquement les Electronics Store à ajouter une ligne de communication WhatsApp directe et instantanée. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vous manquez des opportunités de vente par le canal le plus utilisé",
+        "solution": "ajouter une ligne de communication WhatsApp directe et instantanée"
+      }
+    },
+    {
+      "name": "Atlas Electronics Store Group 2",
+      "category": "Electronics Store",
+      "address": "5 Rue de la Liberté, Casablanca, Morocco",
+      "phone": "+212 5 16 31 50 23",
+      "email": null,
+      "website": "https://example-1525.com",
+      "rating": 4.3,
+      "reviews": 457,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 5 Rue de la Liberté, Casablanca, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Electronics Store Group 2 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Electronics Store Group 2, c'est [Votre Nom]. J'appelle les Electronics Store de 5 Rue de la Liberté, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Electronics Store à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Royal Electronics Store Group 7",
+      "category": "Electronics Store",
+      "address": "11 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 6 44 86 69 50",
+      "email": "contact@example-6.com",
+      "website": "https://example-6793.com",
+      "rating": 4.5,
+      "reviews": 149,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 11 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Royal Electronics Store Group 7 👋 J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google. Je peux vous aider à optimiser votre SEO local pour être le premier résultat de votre ville rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Royal Electronics Store Group 7, c'est [Votre Nom]. J'appelle les Electronics Store de 11 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre site n'apparaît pas assez haut dans les résultats locaux de Google.\nVALUE: On aide spécifiquement les Electronics Store à optimiser votre SEO local pour être le premier résultat de votre ville. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "votre site n'apparaît pas assez haut dans les résultats locaux de Google",
+        "solution": "optimiser votre SEO local pour être le premier résultat de votre ville"
+      }
+    },
+    {
+      "name": "Riad Electronics Store Artisan 12",
+      "category": "Electronics Store",
+      "address": "120 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 6 47 77 51 66",
+      "email": null,
+      "website": "https://example-11411.com",
+      "rating": 4.5,
+      "reviews": 332,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 120 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Riad Electronics Store Artisan 12 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Riad Electronics Store Artisan 12, c'est [Votre Nom]. J'appelle les Electronics Store de 120 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Electronics Store à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    },
+    {
+      "name": "Sahara Electronics Store Pro 3",
+      "category": "Electronics Store",
+      "address": "38 Rue Zerktouni, Casablanca, Morocco",
+      "phone": "+212 6 41 71 32 54",
+      "email": "contact@example-2.com",
+      "website": "https://example-2880.com",
+      "rating": 4.6,
+      "reviews": 36,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 05:18:31",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 0,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electronics Store à 38 Rue Zerktouni, Casablanca, Morocco, j'ai remarqué que votre présence digitale pourrait être optimisée.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Sahara Electronics Store Pro 3 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Sahara Electronics Store Pro 3, c'est [Votre Nom]. J'appelle les Electronics Store de 38 Rue Zerktouni, Casablanca, Morocco pour une proposition rapide.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide spécifiquement les Electronics Store à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electronics Store par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "generic",
+        "pain_point": "votre présence digitale pourrait être optimisée",
+        "solution": "améliorer votre stratégie de visibilité locale"
+      }
+    }
+  ]
+}

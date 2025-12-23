@@ -1,0 +1,61 @@
+name,category,address,phone,email,website,rating,reviews,maps_link,scraped_at,priority_score,need_no_website,need_low_reviews,need_bad_rating,need_slow_website,need_no_whatsapp,need_no_ssl,need_needs_seo,offer_email,offer_whatsapp,offer_call_script
+Local pizza Group 1,pizza,"36 Main St, lyon",+33 1 80 88 70,,,3.3,207,https://maps.google.com/?q=Local+pizza+Group+1,2025-12-20 04:25:51,55,True,False,True,False,False,False,False,"Bonjour,
+
+Je suis tombé sur votre fiche pizza à 36 Main St, lyon et j'ai remarqué que vous n'avez pas encore de site web professionnel.
+
+Je peux vous aider à créer un site vitrine moderne qui rassure vos futurs clients en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour Local pizza Group 1, j'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel. Je peux vous aider à créer un site vitrine moderne qui rassure vos futurs clients. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel.
+VALUE: On aide les pizza à créer un site vitrine moderne qui rassure vos futurs clients.
+CLOSE: Avez-vous un moment demain ?"
+City pizza Center 5,pizza,"47 Main St, lyon",+33 1 15 44 25,,,3.8,450,https://maps.google.com/?q=City+pizza+Center+5,2025-12-20 04:25:51,55,True,False,True,False,False,False,False,"Bonjour,
+
+Je suis tombé sur votre fiche pizza à 47 Main St, lyon et j'ai remarqué que vous n'avez pas encore de site web professionnel.
+
+Je peux vous aider à créer un site vitrine moderne qui rassure vos futurs clients en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour City pizza Center 5, j'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel. Je peux vous aider à créer un site vitrine moderne qui rassure vos futurs clients. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel.
+VALUE: On aide les pizza à créer un site vitrine moderne qui rassure vos futurs clients.
+CLOSE: Avez-vous un moment demain ?"
+City pizza Group 4,pizza,"55 Main St, lyon",+33 1 36 92 88,contact@example-3.com,https://www.example-3.com,5.0,454,https://maps.google.com/?q=City+pizza+Group+4,2025-12-20 04:25:51,20,False,False,False,True,False,False,True,"Bonjour,
+
+Je suis tombé sur votre fiche pizza à 55 Main St, lyon et votre présence digitale pourrait être optimisée.
+
+Je peux vous aider à booster votre visibilité locale en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour City pizza Group 4, j'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à booster votre visibilité locale. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que votre présence digitale pourrait être optimisée.
+VALUE: On aide les pizza à booster votre visibilité locale.
+CLOSE: Avez-vous un moment demain ?"
+Top pizza Center 2,pizza,"25 Main St, lyon",+33 1 76 19 94,contact@example-1.com,https://www.example-1.com,3.6,225,https://maps.google.com/?q=Top+pizza+Center+2,2025-12-20 04:25:51,15,False,False,True,False,False,False,True,"Bonjour,
+
+Je suis tombé sur votre fiche pizza à 25 Main St, lyon et j'ai vu que votre note Google est de 3.6/5.
+
+Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour Top pizza Center 2, j'ai vu que j'ai vu que votre note Google est de 3.6/5. Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que j'ai vu que votre note Google est de 3.6/5.
+VALUE: On aide les pizza à remonter votre note moyenne et gérer vos avis automatiquement.
+CLOSE: Avez-vous un moment demain ?"
+Local pizza Services 3,pizza,"63 Main St, lyon",+33 1 95 23 26,contact@example-2.com,https://www.example-2.com,4.5,120,https://maps.google.com/?q=Local+pizza+Services+3,2025-12-20 04:25:51,10,False,False,False,False,True,False,True,"Bonjour,
+
+Je suis tombé sur votre fiche pizza à 63 Main St, lyon et il est difficile de vous contacter rapidement par chat.
+
+Je peux vous aider à installer un bouton WhatsApp pour capturer plus de prospects en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour Local pizza Services 3, j'ai vu que il est difficile de vous contacter rapidement par chat. Je peux vous aider à installer un bouton WhatsApp pour capturer plus de prospects. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que il est difficile de vous contacter rapidement par chat.
+VALUE: On aide les pizza à installer un bouton WhatsApp pour capturer plus de prospects.
+CLOSE: Avez-vous un moment demain ?"

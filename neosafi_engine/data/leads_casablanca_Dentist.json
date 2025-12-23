@@ -1,0 +1,506 @@
+[
+  {
+    "name": "Elite Dentist Solutions 3",
+    "category": "Dentist",
+    "address": "40 Main St, casablanca",
+    "phone": "+33 1 57 61 52",
+    "email": null,
+    "website": "https://www.example-2.com",
+    "rating": 3.8,
+    "reviews": 471,
+    "maps_link": "https://maps.google.com/?q=Elite+Dentist+Solutions+3",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 80,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 40 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Elite Dentist Solutions 3, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Local Dentist Services 10",
+    "category": "Dentist",
+    "address": "62 Main St, casablanca",
+    "phone": "+33 1 84 82 80",
+    "email": "contact@example-9.com",
+    "website": "https://www.example-9.com",
+    "rating": 3.5,
+    "reviews": 30,
+    "maps_link": "https://maps.google.com/?q=Local+Dentist+Services+10",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 80,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 62 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Local Dentist Services 10, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Elite Dentist Solutions 9",
+    "category": "Dentist",
+    "address": "66 Main St, casablanca",
+    "phone": "+33 1 83 76 53",
+    "email": "contact@example-8.com",
+    "website": "https://www.example-8.com",
+    "rating": 3.4,
+    "reviews": 269,
+    "maps_link": "https://maps.google.com/?q=Elite+Dentist+Solutions+9",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": true
+    },
+    "priority_score": 75,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 66 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Elite Dentist Solutions 9, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Elite Dentist Center 1",
+    "category": "Dentist",
+    "address": "37 Main St, casablanca",
+    "phone": "+33 1 67 72 77",
+    "email": "contact@example-0.com",
+    "website": "https://www.example-0.com",
+    "rating": 3.4,
+    "reviews": 447,
+    "maps_link": "https://maps.google.com/?q=Elite+Dentist+Center+1",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 70,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 37 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Elite Dentist Center 1, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "City Dentist Center 11",
+    "category": "Dentist",
+    "address": "37 Main St, casablanca",
+    "phone": "+33 1 28 41 18",
+    "email": null,
+    "website": null,
+    "rating": 3.1,
+    "reviews": 278,
+    "maps_link": "https://maps.google.com/?q=City+Dentist+Center+11",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": true,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": false
+    },
+    "priority_score": 70,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 37 Main St, casablanca et j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients.\n\nJe peux vous aider à créer un site moderne et rassurant qui augmente vos réservations en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour City Dentist Center 11, j'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients. Je peux vous aider à créer un site moderne et rassurant qui augmente vos réservations. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients.\nVALUE: On aide les Dentist à créer un site moderne et rassurant qui augmente vos réservations.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Premium Dentist Hub 14",
+    "category": "Dentist",
+    "address": "93 Main St, casablanca",
+    "phone": "+33 1 15 19 70",
+    "email": "contact@example-13.com",
+    "website": "https://www.example-13.com",
+    "rating": 3.1,
+    "reviews": 489,
+    "maps_link": "https://maps.google.com/?q=Premium+Dentist+Hub+14",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 70,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 93 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Premium Dentist Hub 14, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Top Dentist Solutions 17",
+    "category": "Dentist",
+    "address": "48 Main St, casablanca",
+    "phone": "+33 1 17 69 28",
+    "email": "contact@example-16.com",
+    "website": "https://www.example-16.com",
+    "rating": 3.7,
+    "reviews": 438,
+    "maps_link": "https://maps.google.com/?q=Top+Dentist+Solutions+17",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 70,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 48 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Top Dentist Solutions 17, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Top Dentist Services 7",
+    "category": "Dentist",
+    "address": "76 Main St, casablanca",
+    "phone": "+33 1 97 32 70",
+    "email": null,
+    "website": "https://www.example-6.com",
+    "rating": 3.0,
+    "reviews": 421,
+    "maps_link": "https://maps.google.com/?q=Top+Dentist+Services+7",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": true
+    },
+    "priority_score": 65,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 76 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Top Dentist Services 7, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Top Dentist Center 15",
+    "category": "Dentist",
+    "address": "82 Main St, casablanca",
+    "phone": "+33 1 78 17 91",
+    "email": "contact@example-14.com",
+    "website": "https://www.example-14.com",
+    "rating": 4.1,
+    "reviews": 103,
+    "maps_link": "https://maps.google.com/?q=Top+Dentist+Center+15",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": true
+    },
+    "priority_score": 65,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 82 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Top Dentist Center 15, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "City Dentist Services 18",
+    "category": "Dentist",
+    "address": "22 Main St, casablanca",
+    "phone": "+33 1 97 51 49",
+    "email": "contact@example-17.com",
+    "website": "https://www.example-17.com",
+    "rating": 3.6,
+    "reviews": 329,
+    "maps_link": "https://maps.google.com/?q=City+Dentist+Services+18",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": true,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": true
+    },
+    "priority_score": 65,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 22 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour City Dentist Services 18, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "City Dentist Center 6",
+    "category": "Dentist",
+    "address": "6 Main St, casablanca",
+    "phone": "+33 1 90 48 81",
+    "email": "contact@example-5.com",
+    "website": "https://www.example-5.com",
+    "rating": 4.4,
+    "reviews": 442,
+    "maps_link": "https://maps.google.com/?q=City+Dentist+Center+6",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 60,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 6 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour City Dentist Center 6, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Local Dentist Services 12",
+    "category": "Dentist",
+    "address": "83 Main St, casablanca",
+    "phone": "+33 1 96 41 31",
+    "email": "contact@example-11.com",
+    "website": "https://www.example-11.com",
+    "rating": 4.2,
+    "reviews": 430,
+    "maps_link": "https://maps.google.com/?q=Local+Dentist+Services+12",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 60,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 83 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Local Dentist Services 12, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Best Dentist Center 13",
+    "category": "Dentist",
+    "address": "42 Main St, casablanca",
+    "phone": "+33 1 50 94 40",
+    "email": null,
+    "website": "https://www.example-12.com",
+    "rating": 4.8,
+    "reviews": 391,
+    "maps_link": "https://maps.google.com/?q=Best+Dentist+Center+13",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true,
+      "broken_link": true
+    },
+    "priority_score": 60,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 42 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Best Dentist Center 13, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Best Dentist Hub 4",
+    "category": "Dentist",
+    "address": "6 Main St, casablanca",
+    "phone": "+33 1 64 54 74",
+    "email": null,
+    "website": null,
+    "rating": 5.0,
+    "reviews": 256,
+    "maps_link": "https://maps.google.com/?q=Best+Dentist+Hub+4",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": true,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": false
+    },
+    "priority_score": 50,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 6 Main St, casablanca et j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients.\n\nJe peux vous aider à créer un site moderne et rassurant qui augmente vos réservations en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Best Dentist Hub 4, j'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients. Je peux vous aider à créer un site moderne et rassurant qui augmente vos réservations. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients.\nVALUE: On aide les Dentist à créer un site moderne et rassurant qui augmente vos réservations.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Top Dentist Solutions 16",
+    "category": "Dentist",
+    "address": "67 Main St, casablanca",
+    "phone": "+33 1 98 29 64",
+    "email": null,
+    "website": null,
+    "rating": 4.8,
+    "reviews": 406,
+    "maps_link": "https://maps.google.com/?q=Top+Dentist+Solutions+16",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": true,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": false
+    },
+    "priority_score": 50,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 67 Main St, casablanca et j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients.\n\nJe peux vous aider à créer un site moderne et rassurant qui augmente vos réservations en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Top Dentist Solutions 16, j'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients. Je peux vous aider à créer un site moderne et rassurant qui augmente vos réservations. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel, ce qui peut freiner certains clients.\nVALUE: On aide les Dentist à créer un site moderne et rassurant qui augmente vos réservations.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Best Dentist Center 5",
+    "category": "Dentist",
+    "address": "65 Main St, casablanca",
+    "phone": "+33 1 11 45 13",
+    "email": null,
+    "website": "https://www.example-4.com",
+    "rating": 4.4,
+    "reviews": 22,
+    "maps_link": "https://maps.google.com/?q=Best+Dentist+Center+5",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": true,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": true
+    },
+    "priority_score": 45,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 65 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Best Dentist Center 5, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "City Dentist Services 8",
+    "category": "Dentist",
+    "address": "7 Main St, casablanca",
+    "phone": "+33 1 63 19 77",
+    "email": "contact@example-7.com",
+    "website": "https://www.example-7.com",
+    "rating": 4.9,
+    "reviews": 459,
+    "maps_link": "https://maps.google.com/?q=City+Dentist+Services+8",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": true
+    },
+    "priority_score": 45,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 7 Main St, casablanca et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\n\nJe peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour City Dentist Services 8, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.\nVALUE: On aide les Dentist à réparer votre accès et remettre en ligne une vitrine performante.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Local Dentist Hub 2",
+    "category": "Dentist",
+    "address": "95 Main St, casablanca",
+    "phone": "+33 1 31 14 35",
+    "email": "contact@example-1.com",
+    "website": "https://www.example-1.com",
+    "rating": 3.1,
+    "reviews": 499,
+    "maps_link": "https://maps.google.com/?q=Local+Dentist+Hub+2",
+    "scraped_at": "2025-12-20 16:28:34",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": false,
+      "broken_link": false
+    },
+    "priority_score": 40,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche Dentist à 95 Main St, casablanca et j'ai vu que votre note Google est de 3.1/5, ce qui impacte votre visibilité.\n\nJe peux vous aider à remonter votre note moyenne grâce à un système de gestion d'avis automatisé en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Local Dentist Hub 2, j'ai vu que j'ai vu que votre note Google est de 3.1/5, ce qui impacte votre visibilité. Je peux vous aider à remonter votre note moyenne grâce à un système de gestion d'avis automatisé. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai vu que votre note Google est de 3.1/5, ce qui impacte votre visibilité.\nVALUE: On aide les Dentist à remonter votre note moyenne grâce à un système de gestion d'avis automatisé.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  }
+]

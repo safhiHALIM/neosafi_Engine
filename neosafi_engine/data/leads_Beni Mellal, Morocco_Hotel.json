@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T04:22:08.826451",
+    "total_leads": 3,
+    "valid_leads": 3,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Hotel Béni - Mellal Atlass",
+      "category": "Hotel",
+      "address": "Hotel Béni - Mellal Atlass, Chaouki 1, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:22:08",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 80,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Hotel à Hotel Béni - Mellal Atlass, Chaouki 1, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Hotel Béni - Mellal Atlass 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Hotel Béni - Mellal Atlass, c'est [Votre Nom]. J'appelle les Hotel de Hotel Béni - Mellal Atlass, Chaouki 1, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Hotel à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Hotel par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "hôtel Beni mellal Ouzoud",
+      "category": "Hotel",
+      "address": "hôtel Beni mellal Ouzoud, RN8, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23000, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:22:08",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 80,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Hotel à hôtel Beni mellal Ouzoud, RN8, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23000, Maroc ⵍⵎⵖⵔⵉⴱ المغرب, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour hôtel Beni mellal Ouzoud 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour hôtel Beni mellal Ouzoud, c'est [Votre Nom]. J'appelle les Hotel de hôtel Beni mellal Ouzoud, RN8, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23000, Maroc ⵍⵎⵖⵔⵉⴱ المغرب pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Hotel à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Hotel par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Club Kahrama Béni Mellal",
+      "category": "Hotel",
+      "address": "Club Kahrama Béni Mellal, RP3215, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "scraped_at": "2025-12-21 04:22:08",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 80,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Hotel à Club Kahrama Béni Mellal, RP3215, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Club Kahrama Béni Mellal 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Club Kahrama Béni Mellal, c'est [Votre Nom]. J'appelle les Hotel de Club Kahrama Béni Mellal, RP3215, Beni Mellal ⴰⵢⵜ ⵎⵍⵍⴰⵍ بني ملال, Pachalik de Beni Mellal, Province de Beni Mellal إقليم بني ملال, Béni Mellal-Khénifra ⴰⵢⵜ ⵎⵍⵍⴰⵍ-ⵅⵏⵉⴼⵕⴰ بني ملال-خنيفرة, 23010, Maroc ⵍⵎⵖⵔⵉⴱ المغرب pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Hotel à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Hotel par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    }
+  ]
+}

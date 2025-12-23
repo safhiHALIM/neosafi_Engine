@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Local pizza Group 1",
+    "category": "pizza",
+    "address": "36 Main St, lyon",
+    "phone": "+33 1 80 88 70",
+    "email": null,
+    "website": null,
+    "rating": 3.3,
+    "reviews": 207,
+    "maps_link": "https://maps.google.com/?q=Local+pizza+Group+1",
+    "scraped_at": "2025-12-20 04:25:51",
+    "needs_profile": {
+      "no_website": true,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false
+    },
+    "priority_score": 55,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche pizza à 36 Main St, lyon et j'ai remarqué que vous n'avez pas encore de site web professionnel.\n\nJe peux vous aider à créer un site vitrine moderne qui rassure vos futurs clients en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Local pizza Group 1, j'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel. Je peux vous aider à créer un site vitrine moderne qui rassure vos futurs clients. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel.\nVALUE: On aide les pizza à créer un site vitrine moderne qui rassure vos futurs clients.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "City pizza Center 5",
+    "category": "pizza",
+    "address": "47 Main St, lyon",
+    "phone": "+33 1 15 44 25",
+    "email": null,
+    "website": null,
+    "rating": 3.8,
+    "reviews": 450,
+    "maps_link": "https://maps.google.com/?q=City+pizza+Center+5",
+    "scraped_at": "2025-12-20 04:25:51",
+    "needs_profile": {
+      "no_website": true,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false
+    },
+    "priority_score": 55,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche pizza à 47 Main St, lyon et j'ai remarqué que vous n'avez pas encore de site web professionnel.\n\nJe peux vous aider à créer un site vitrine moderne qui rassure vos futurs clients en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour City pizza Center 5, j'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel. Je peux vous aider à créer un site vitrine moderne qui rassure vos futurs clients. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai remarqué que vous n'avez pas encore de site web professionnel.\nVALUE: On aide les pizza à créer un site vitrine moderne qui rassure vos futurs clients.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "City pizza Group 4",
+    "category": "pizza",
+    "address": "55 Main St, lyon",
+    "phone": "+33 1 36 92 88",
+    "email": "contact@example-3.com",
+    "website": "https://www.example-3.com",
+    "rating": 5.0,
+    "reviews": 454,
+    "maps_link": "https://maps.google.com/?q=City+pizza+Group+4",
+    "scraped_at": "2025-12-20 04:25:51",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": true,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": true
+    },
+    "priority_score": 20,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche pizza à 55 Main St, lyon et votre présence digitale pourrait être optimisée.\n\nJe peux vous aider à booster votre visibilité locale en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour City pizza Group 4, j'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à booster votre visibilité locale. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide les pizza à booster votre visibilité locale.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Top pizza Center 2",
+    "category": "pizza",
+    "address": "25 Main St, lyon",
+    "phone": "+33 1 76 19 94",
+    "email": "contact@example-1.com",
+    "website": "https://www.example-1.com",
+    "rating": 3.6,
+    "reviews": 225,
+    "maps_link": "https://maps.google.com/?q=Top+pizza+Center+2",
+    "scraped_at": "2025-12-20 04:25:51",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": true
+    },
+    "priority_score": 15,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche pizza à 25 Main St, lyon et j'ai vu que votre note Google est de 3.6/5.\n\nJe peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Top pizza Center 2, j'ai vu que j'ai vu que votre note Google est de 3.6/5. Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai vu que votre note Google est de 3.6/5.\nVALUE: On aide les pizza à remonter votre note moyenne et gérer vos avis automatiquement.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Local pizza Services 3",
+    "category": "pizza",
+    "address": "63 Main St, lyon",
+    "phone": "+33 1 95 23 26",
+    "email": "contact@example-2.com",
+    "website": "https://www.example-2.com",
+    "rating": 4.5,
+    "reviews": 120,
+    "maps_link": "https://maps.google.com/?q=Local+pizza+Services+3",
+    "scraped_at": "2025-12-20 04:25:51",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true
+    },
+    "priority_score": 10,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche pizza à 63 Main St, lyon et il est difficile de vous contacter rapidement par chat.\n\nJe peux vous aider à installer un bouton WhatsApp pour capturer plus de prospects en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Local pizza Services 3, j'ai vu que il est difficile de vous contacter rapidement par chat. Je peux vous aider à installer un bouton WhatsApp pour capturer plus de prospects. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que il est difficile de vous contacter rapidement par chat.\nVALUE: On aide les pizza à installer un bouton WhatsApp pour capturer plus de prospects.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  }
+]

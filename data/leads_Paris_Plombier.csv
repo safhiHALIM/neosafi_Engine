@@ -1,0 +1,37 @@
+name,category,address,phone,email,website,rating,reviews,maps_link,scraped_at,priority_score,need_no_website,need_low_reviews,need_bad_rating,need_slow_website,need_no_whatsapp,need_no_ssl,need_needs_seo,offer_email,offer_whatsapp,offer_call_script
+"Top ""Plombier"" Center 1","""Plombier""","13 Main St, ""Paris""",+33 1 40 94 60,contact@example-0.com,https://www.example-0.com,3.6,16,"https://maps.google.com/?q=Top+""Plombier""+Center+1",2025-12-20 04:02:25,25,False,True,True,False,False,False,False,"Bonjour,
+
+Je suis tombé sur votre fiche ""Plombier"" à 13 Main St, ""Paris"" et j'ai vu que votre note Google est de 3.6/5.
+
+Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour Top ""Plombier"" Center 1, j'ai vu que j'ai vu que votre note Google est de 3.6/5. Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que j'ai vu que votre note Google est de 3.6/5.
+VALUE: On aide les ""Plombier"" à remonter votre note moyenne et gérer vos avis automatiquement.
+CLOSE: Avez-vous un moment demain ?"
+"City ""Plombier"" Solutions 3","""Plombier""","54 Main St, ""Paris""",+33 1 48 87 77,contact@example-2.com,https://www.example-2.com,4.0,272,"https://maps.google.com/?q=City+""Plombier""+Solutions+3",2025-12-20 04:02:25,25,False,False,True,False,True,False,True,"Bonjour,
+
+Je suis tombé sur votre fiche ""Plombier"" à 54 Main St, ""Paris"" et j'ai vu que votre note Google est de 4.0/5.
+
+Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour City ""Plombier"" Solutions 3, j'ai vu que j'ai vu que votre note Google est de 4.0/5. Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que j'ai vu que votre note Google est de 4.0/5.
+VALUE: On aide les ""Plombier"" à remonter votre note moyenne et gérer vos avis automatiquement.
+CLOSE: Avez-vous un moment demain ?"
+"Elite ""Plombier"" Group 2","""Plombier""","62 Main St, ""Paris""",+33 1 26 58 28,contact@example-1.com,https://www.example-1.com,4.6,471,"https://maps.google.com/?q=Elite+""Plombier""+Group+2",2025-12-20 04:02:25,0,False,False,False,False,False,False,False,"Bonjour,
+
+Je suis tombé sur votre fiche ""Plombier"" à 62 Main St, ""Paris"" et votre présence digitale pourrait être optimisée.
+
+Je peux vous aider à booster votre visibilité locale en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour Elite ""Plombier"" Group 2, j'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à booster votre visibilité locale. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que votre présence digitale pourrait être optimisée.
+VALUE: On aide les ""Plombier"" à booster votre visibilité locale.
+CLOSE: Avez-vous un moment demain ?"

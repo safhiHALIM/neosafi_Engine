@@ -1,0 +1,27 @@
+address,category,email,maps_link,name,needs_profile_bad_rating,needs_profile_broken_link,needs_profile_low_reviews,needs_profile_needs_seo,needs_profile_no_ssl,needs_profile_no_website,needs_profile_no_whatsapp,needs_profile_slow_website,offer_call_script,offer_email,offer_pain_point,offer_primary_need,offer_solution,offer_whatsapp,phone,priority_score,rating,reviews,scraped_at,website
+"46 Main St, ""Lyon""","""Pizza""",contact@example-1.com,"https://maps.google.com/?q=Top+""Pizza""+Solutions+2","Top ""Pizza"" Solutions 2",False,False,False,True,False,False,True,False,"INTRO: Bonjour Top ""Pizza"" Solutions 2, c'est [Votre Nom]. J'appelle les ""Pizza"" de 46 Main St, ""Lyon"" pour une proposition rapide.
+HOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.
+VALUE: On aide spécifiquement les ""Pizza"" à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.
+SOCIAL_PROOF: Nous travaillons avec environ 15-20 ""Pizza"" par mois dans votre secteur.
+CLOSE: Ça vous intéresse ? On peut voir ça rapidement ?","Bonjour,
+
+Lors de ma prospection auprès des ""Pizza"" à 46 Main St, ""Lyon"", j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.
+
+En tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,","vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",no_whatsapp,installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux,"Bonjour Top ""Pizza"" Solutions 2 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",+33 1 80 65 41,15,4.8,475,2025-12-20 16:51:01,https://www.example-1.com
+"80 Main St, ""Lyon""","""Pizza""",,"https://maps.google.com/?q=Local+""Pizza""+Group+1","Local ""Pizza"" Group 1",False,False,False,False,False,False,False,False,"INTRO: Bonjour Local ""Pizza"" Group 1, c'est [Votre Nom]. J'appelle les ""Pizza"" de 80 Main St, ""Lyon"" pour une proposition rapide.
+HOOK: J'ai vu que votre présence digitale pourrait être optimisée.
+VALUE: On aide spécifiquement les ""Pizza"" à améliorer votre stratégie de visibilité locale. Ça prend environ 2 semaines.
+SOCIAL_PROOF: Nous travaillons avec environ 15-20 ""Pizza"" par mois dans votre secteur.
+CLOSE: Ça vous intéresse ? On peut voir ça rapidement ?","Bonjour,
+
+Lors de ma prospection auprès des ""Pizza"" à 80 Main St, ""Lyon"", j'ai remarqué que votre présence digitale pourrait être optimisée.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,",votre présence digitale pourrait être optimisée,generic,améliorer votre stratégie de visibilité locale,"Bonjour Local ""Pizza"" Group 1 👋 J'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à améliorer votre stratégie de visibilité locale rapidement. Vous avez 5 min pour en parler ?",+33 1 55 13 48,0,4.7,200,2025-12-20 16:51:01,https://www.example-0.com

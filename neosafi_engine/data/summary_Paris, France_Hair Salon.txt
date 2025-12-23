@@ -1,0 +1,166 @@
+================================================================================
+NEOSAFI ENGINE - LEADS SUMMARY
+================================================================================
+
+Generated: 2025-12-20 19:08:33
+Total Leads: 5
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #1: Hair salon Central
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 120 Avenue du Général de Gaulle, Paris, France
+Phone: 04 24 43 75 36
+Website: None
+Rating: 4.2/5
+Reviews: 147
+
+IDENTIFIED NEEDS:
+  • no_website
+
+PRIMARY OPPORTUNITY:
+  Need: no_website
+  Pain Point: vous n'avez pas encore de site web professionnel visible en ligne
+  Solution: créer une vitrine digitale moderne qui capture vos clients 24/7
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 120 Avenue du Général de Gaulle, Paris, France, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.
+
+En tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #2: Hair salon Services
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 145 Rue des Fleurs, Paris, France
+Phone: 04 93 45 68 71
+Website: https://www.hair-salon-services.example-site.com
+Rating: 2.8/5
+Reviews: 128
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • no_whatsapp
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: une faible moyenne vous handicape face à vos concurrents locaux
+  Solution: améliorer systématiquement vos avis clients et votre crédibilité
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 145 Rue des Fleurs, Paris, France, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #3: Hair salon Idéal
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 94 Avenue du Général de Gaulle, Paris, France
+Phone: 02 39 47 18 91
+Website: https://www.hair-salon-ideal.example-site.com
+Rating: 2.7/5
+Reviews: 96
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: votre note Google est une vraie limite pour attirer de nouveaux clients
+  Solution: mettre en place une stratégie de gestion d'avis pour remonter votre notation
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 94 Avenue du Général de Gaulle, Paris, France, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #4: Hair salon Thomas
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 102 Rue des Fleurs, Paris, France
+Phone: 05 22 35 96 69
+Website: https://www.hair-salon-thomas.example-site.com
+Rating: 3.2/5
+Reviews: 138
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: une faible moyenne vous handicape face à vos concurrents locaux
+  Solution: améliorer systématiquement vos avis clients et votre crédibilité
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 102 Rue des Fleurs, Paris, France, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #5: Hair salon Moderne
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 140 Avenue Foch, Paris, France
+Phone: 02 67 72 58 89
+Website: https://www.hair-salon-moderne.example-site.com
+Rating: 2.7/5
+Reviews: 53
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: votre note Google est une vraie limite pour attirer de nouveaux clients
+  Solution: mettre en place une stratégie de gestion d'avis pour remonter votre notation
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 140 Avenue Foch, Paris, France, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+================================================================================
+END OF REPORT
+================================================================================

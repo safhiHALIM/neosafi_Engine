@@ -1,0 +1,100 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T01:19:33.282923",
+    "total_leads": 3,
+    "valid_leads": 3,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "TACOS PARIS",
+      "category": "Restaurant",
+      "address": "Paris",
+      "phone": null,
+      "website": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/search/Restaurant+in+Paris/@33.2361639,-9.8109882,8z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "scraped_at": "2025-12-21 01:19:31",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à Paris, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour TACOS PARIS 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour TACOS PARIS, c'est [Votre Nom]. J'appelle les Restaurant de Paris pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Restaurant à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    },
+    {
+      "name": "Paris Food",
+      "category": "Restaurant",
+      "address": "Paris",
+      "phone": null,
+      "website": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/place/Paris+Food/@33.2361639,-9.8109882,8z/data=!4m10!1m2!2m1!1sRestaurant+in+Paris!3m6!1s0xda91d593052dfdd:0x846bc9bd00167768!8m2!3d33.2534155!4d-8.5030698!15sChNSZXN0YXVyYW50IGluIFBhcmlzWhUiE3Jlc3RhdXJhbnQgaW4gcGFyaXOSAQpyZXN0YXVyYW50mgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJxYldOSFUwVlJFQUXgAQD6AQQIABAW!16s%2Fg%2F11s8mx9tn6?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "scraped_at": "2025-12-21 01:19:31",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à Paris, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Paris Food 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Paris Food, c'est [Votre Nom]. J'appelle les Restaurant de Paris pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Restaurant à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "La Maison du Boulevard",
+      "category": "Restaurant",
+      "address": "Paris",
+      "phone": null,
+      "website": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/place/Paris+Food/@33.2361639,-9.8109882,8z/data=!4m10!1m2!2m1!1sRestaurant+in+Paris!3m6!1s0xda91d593052dfdd:0x846bc9bd00167768!8m2!3d33.2534155!4d-8.5030698!15sChNSZXN0YXVyYW50IGluIFBhcmlzWhUiE3Jlc3RhdXJhbnQgaW4gcGFyaXOSAQpyZXN0YXVyYW50mgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJxYldOSFUwVlJFQUXgAQD6AQQIABAW!16s%2Fg%2F11s8mx9tn6?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "scraped_at": "2025-12-21 01:19:32",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Restaurant à Paris, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour La Maison du Boulevard 👋 J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés. Je peux vous aider à mettre en place une présence web qui booste vos réservations rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour La Maison du Boulevard, c'est [Votre Nom]. J'appelle les Restaurant de Paris pour une proposition rapide.\nHOOK: J'ai vu que votre absence en ligne vous fait perdre des prospects qualifiés.\nVALUE: On aide spécifiquement les Restaurant à mettre en place une présence web qui booste vos réservations. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Restaurant par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "votre absence en ligne vous fait perdre des prospects qualifiés",
+        "solution": "mettre en place une présence web qui booste vos réservations"
+      }
+    }
+  ]
+}

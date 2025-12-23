@@ -1,0 +1,77 @@
+{
+  "category": "pizza",
+  "city": "",
+  "timestamp": "2025-12-21T23:52:11.934371",
+  "results": [
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, Uvu Uda, Askira-Uba, Borno State, Nigeria",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11"
+    },
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, Rue Labrouste, Quartier Saint-Lambert, 15th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75015, France",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11"
+    },
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, Rue Marguerite de Rochechouart, Quartier de Rochechouart, 9th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75009, France",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11"
+    },
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, 35, Via Giulio Rocco, Garbatella, Municipio Roma VIII, Rome, Roma Capitale, Lazio, 00145, Italy",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11"
+    },
+    {
+      "name": "Pizza",
+      "category": "pizza",
+      "address": "Pizza, Via Corrado Segre, San Paolo, Municipio Roma VIII, Rome, Roma Capitale, Lazio, 00146, Italy",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 23:52:11"
+    }
+  ]
+}

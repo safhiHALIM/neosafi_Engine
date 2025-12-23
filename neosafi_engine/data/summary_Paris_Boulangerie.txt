@@ -1,0 +1,44 @@
+================================================================================
+NEOSAFI ENGINE - LEADS SUMMARY
+================================================================================
+
+Generated: 2025-12-20 17:27:42
+Total Leads: 1
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #1: Boulangerie, Pâtisserie de France
+────────────────────────────────────────────────────────────────────────────────
+Category: Boulangerie
+Address: Paris
+Phone: Numéro de téléphone: 0633-476345 
+Website: https://app.site123.com/?w=9342007&disableCache=4441655
+Rating: 0.0/5
+Reviews: 0
+
+IDENTIFIED NEEDS:
+  • low_reviews
+  • bad_rating
+  • slow_website
+  • no_whatsapp
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: votre note Google est une vraie limite pour attirer de nouveaux clients
+  Solution: mettre en place une stratégie de gestion d'avis pour remonter votre notation
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Boulangerie à Paris, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+================================================================================
+END OF REPORT
+================================================================================

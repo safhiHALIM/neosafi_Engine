@@ -1,0 +1,166 @@
+================================================================================
+NEOSAFI ENGINE - LEADS SUMMARY
+================================================================================
+
+Generated: 2025-12-21 01:15:40
+Total Leads: 5
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #1: Restaurant Passion
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 39 Boulevard de la Liberté, London, UK
+Phone: 01 20 53 84 46
+Website: https://www.restaurant-passion.example-site.com
+Rating: 2.8/5
+Reviews: 3
+
+IDENTIFIED NEEDS:
+  • low_reviews
+  • bad_rating
+  • no_whatsapp
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: votre note Google est une vraie limite pour attirer de nouveaux clients
+  Solution: mettre en place une stratégie de gestion d'avis pour remonter votre notation
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 39 Boulevard de la Liberté, London, UK, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #2: Centre Restaurant
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 88 Rue Pasteur, London, UK
+Phone: 09 53 96 61 49
+Website: https://www.centre-restaurant.example-site.com
+Rating: 3.5/5
+Reviews: 120
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • no_whatsapp
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: votre note Google est une vraie limite pour attirer de nouveaux clients
+  Solution: mettre en place une stratégie de gestion d'avis pour remonter votre notation
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 88 Rue Pasteur, London, UK, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #3: Maison Restaurant
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 90 Rue de Paris, London, UK
+Phone: 09 32 39 37 80
+Website: https://www.maison-restaurant.example-site.com
+Rating: 2.9/5
+Reviews: 69
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • no_whatsapp
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: une faible moyenne vous handicape face à vos concurrents locaux
+  Solution: améliorer systématiquement vos avis clients et votre crédibilité
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 90 Rue de Paris, London, UK, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #4: Restaurant Premium
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 118 Boulevard de la Liberté, London, UK
+Phone: 09 79 57 52 10
+Website: https://www.restaurant-premium.example-site.com
+Rating: 4.1/5
+Reviews: 93
+
+IDENTIFIED NEEDS:
+  • bad_rating
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: une faible moyenne vous handicape face à vos concurrents locaux
+  Solution: améliorer systématiquement vos avis clients et votre crédibilité
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 118 Boulevard de la Liberté, London, UK, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #5: Restaurant Petit
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 82 Avenue du Général de Gaulle, London, UK
+Phone: 03 16 48 66 36
+Website: https://www.restaurant-petit.example-site.com
+Rating: 4.2/5
+Reviews: 99
+
+IDENTIFIED NEEDS:
+
+PRIMARY OPPORTUNITY:
+  Need: generic
+  Pain Point: votre présence digitale pourrait être optimisée
+  Solution: améliorer votre stratégie de visibilité locale
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 82 Avenue du Général de Gaulle, London, UK, j'ai remarqué que votre présence digitale pourrait être optimisée.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+================================================================================
+END OF REPORT
+================================================================================

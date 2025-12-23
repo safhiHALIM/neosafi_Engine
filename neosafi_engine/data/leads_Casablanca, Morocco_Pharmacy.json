@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T05:15:19.728354",
+    "total_leads": 2,
+    "valid_leads": 2,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Pharmacie de Casablanca",
+      "category": "Pharmacy",
+      "address": "Pharmacie de Casablanca, Boulevard de la Croix, Hay Tissir, Arrondissement de Mers Sultan مقاطعة مرس السلطان, Préfecture d’arrondissements Al Fida-Mers Sultan عمالة مقاطعات الفداء مرس السلطان, Casablanca, Pachalik de Casablanca باشوية الدار البيضاء, Prefecture of Casablanca, 20660, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 05:15:19",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Pharmacy à Pharmacie de Casablanca, Boulevard de la Croix, Hay Tissir, Arrondissement de Mers Sultan مقاطعة مرس السلطان, Préfecture d’arrondissements Al Fida-Mers Sultan عمالة مقاطعات الفداء مرس السلطان, Casablanca, Pachalik de Casablanca باشوية الدار البيضاء, Prefecture of Casablanca, 20660, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pharmacie de Casablanca 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pharmacie de Casablanca, c'est [Votre Nom]. J'appelle les Pharmacy de Pharmacie de Casablanca, Boulevard de la Croix, Hay Tissir, Arrondissement de Mers Sultan مقاطعة مرس السلطان, Préfecture d’arrondissements Al Fida-Mers Sultan عمالة مقاطعات الفداء مرس السلطان, Casablanca, Pachalik de Casablanca باشوية الدار البيضاء, Prefecture of Casablanca, 20660, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Pharmacy à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Pharmacy par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    },
+    {
+      "name": "Pharmacie Casablanca صيدلية الدار البيضاء",
+      "category": "Pharmacy",
+      "address": "Pharmacie Casablanca صيدلية الدار البيضاء, 17, Rue Casablanca زنقة الدار البيضاء, Al Mahatta, Lotissement Ben Abdelmoumen, Oujda, Pachalik d'Oujda باشوية وجدة, Oujda-Angad Prefecture, Oriental, 60000, Morocco",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "social_media": null,
+      "rating": 0.0,
+      "reviews": 0,
+      "source": "OpenStreetMap",
+      "verified": true,
+      "scraped_at": "2025-12-21 05:15:19",
+      "needs_profile": {
+        "no_website": true,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 70,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Pharmacy à Pharmacie Casablanca صيدلية الدار البيضاء, 17, Rue Casablanca زنقة الدار البيضاء, Al Mahatta, Lotissement Ben Abdelmoumen, Oujda, Pachalik d'Oujda باشوية وجدة, Oujda-Angad Prefecture, Oriental, 60000, Morocco, j'ai remarqué que vous n'avez pas encore de site web professionnel visible en ligne.\n\nEn tant que spécialiste du digital local, je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Pharmacie Casablanca صيدلية الدار البيضاء 👋 J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne. Je peux vous aider à créer une vitrine digitale moderne qui capture vos clients 24/7 rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Pharmacie Casablanca صيدلية الدار البيضاء, c'est [Votre Nom]. J'appelle les Pharmacy de Pharmacie Casablanca صيدلية الدار البيضاء, 17, Rue Casablanca زنقة الدار البيضاء, Al Mahatta, Lotissement Ben Abdelmoumen, Oujda, Pachalik d'Oujda باشوية وجدة, Oujda-Angad Prefecture, Oriental, 60000, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous n'avez pas encore de site web professionnel visible en ligne.\nVALUE: On aide spécifiquement les Pharmacy à créer une vitrine digitale moderne qui capture vos clients 24/7. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Pharmacy par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_website",
+        "pain_point": "vous n'avez pas encore de site web professionnel visible en ligne",
+        "solution": "créer une vitrine digitale moderne qui capture vos clients 24/7"
+      }
+    }
+  ]
+}

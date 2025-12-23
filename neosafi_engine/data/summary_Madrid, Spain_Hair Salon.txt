@@ -1,0 +1,168 @@
+================================================================================
+NEOSAFI ENGINE - LEADS SUMMARY
+================================================================================
+
+Generated: 2025-12-20 18:53:32
+Total Leads: 5
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #1: Hair salon Dupont
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 94 Rue des Fleurs, Madrid, Spain
+Phone: 04 93 47 59 28
+Website: None
+Rating: 3.6/5
+Reviews: 44
+
+IDENTIFIED NEEDS:
+  • no_website
+  • bad_rating
+
+PRIMARY OPPORTUNITY:
+  Need: no_website
+  Pain Point: votre absence en ligne vous fait perdre des prospects qualifiés
+  Solution: mettre en place une présence web qui booste vos réservations
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 94 Rue des Fleurs, Madrid, Spain, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #2: Atelier Hair salon
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 2 Rue des Fleurs, Madrid, Spain
+Phone: 09 81 12 18 60
+Website: https://www.atelier-hair-salon.example-site.com
+Rating: 3.9/5
+Reviews: 88
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • slow_website
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: une faible moyenne vous handicape face à vos concurrents locaux
+  Solution: améliorer systématiquement vos avis clients et votre crédibilité
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 2 Rue des Fleurs, Madrid, Spain, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #3: Hair salon Frères
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 69 Rue de la République, Madrid, Spain
+Phone: 02 57 60 92 73
+Website: https://www.hair-salon-freres.example-site.com
+Rating: 4.4/5
+Reviews: 59
+
+IDENTIFIED NEEDS:
+  • slow_website
+  • no_whatsapp
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: slow_website
+  Pain Point: la lenteur de votre site augmente vos taux de rebond
+  Solution: optimiser les performances et améliorer l'expérience utilisateur
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 69 Rue de la République, Madrid, Spain, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.
+
+En tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #4: Espace Hair salon
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 35 Rue des Fleurs, Madrid, Spain
+Phone: 04 92 83 21 83
+Website: https://www.espace-hair-salon.example-site.com
+Rating: 3.6/5
+Reviews: 25
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • no_whatsapp
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: une faible moyenne vous handicape face à vos concurrents locaux
+  Solution: améliorer systématiquement vos avis clients et votre crédibilité
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 35 Rue des Fleurs, Madrid, Spain, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #5: Hair salon Prestige
+────────────────────────────────────────────────────────────────────────────────
+Category: Hair Salon
+Address: 89 Boulevard de la Liberté, Madrid, Spain
+Phone: 04 94 93 95 83
+Website: https://www.hair-salon-prestige.example-site.com
+Rating: 4.3/5
+Reviews: 1
+
+IDENTIFIED NEEDS:
+  • low_reviews
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: low_reviews
+  Pain Point: vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité
+  Solution: générer rapidement des avis positifs pour dépasser vos concurrents
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Hair Salon à 89 Boulevard de la Liberté, Madrid, Spain, j'ai remarqué que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.
+
+En tant que spécialiste du digital local, je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+================================================================================
+END OF REPORT
+================================================================================

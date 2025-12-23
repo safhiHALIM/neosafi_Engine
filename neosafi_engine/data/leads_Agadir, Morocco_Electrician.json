@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-21T15:29:40.748798",
+    "total_leads": 5,
+    "valid_leads": 5,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Atlas Electrician Artisan 2",
+      "category": "Electrician",
+      "address": "133 Rue Zerktouni, Agadir, Morocco",
+      "phone": "+212 5 76 79 57 21",
+      "email": null,
+      "website": "https://example-1643.com",
+      "rating": 4.9,
+      "reviews": 206,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 15:29:40",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 30,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electrician à 133 Rue Zerktouni, Agadir, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Atlas Electrician Artisan 2 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Atlas Electrician Artisan 2, c'est [Votre Nom]. J'appelle les Electrician de 133 Rue Zerktouni, Agadir, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Electrician à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electrician par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Medina Electrician Center 1",
+      "category": "Electrician",
+      "address": "178 Boulevard Hassan II, Agadir, Morocco",
+      "phone": "+212 5 37 48 78 42",
+      "email": "contact@example-0.com",
+      "website": "https://example-0626.com",
+      "rating": 4.4,
+      "reviews": 19,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 15:29:40",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": true,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 25,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electrician à 178 Boulevard Hassan II, Agadir, Morocco, j'ai remarqué que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.\n\nEn tant que spécialiste du digital local, je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Medina Electrician Center 1 👋 J'ai vu que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité. Je peux vous aider à générer rapidement des avis positifs pour dépasser vos concurrents rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Medina Electrician Center 1, c'est [Votre Nom]. J'appelle les Electrician de 178 Boulevard Hassan II, Agadir, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité.\nVALUE: On aide spécifiquement les Electrician à générer rapidement des avis positifs pour dépasser vos concurrents. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electrician par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "low_reviews",
+        "pain_point": "vous avez très peu d'avis comparé à vos concurrents, ce qui affecte votre visibilité",
+        "solution": "générer rapidement des avis positifs pour dépasser vos concurrents"
+      }
+    },
+    {
+      "name": "Casablanca Electrician Center 3",
+      "category": "Electrician",
+      "address": "197 Rue Zerktouni, Agadir, Morocco",
+      "phone": "+212 5 28 55 62 54",
+      "email": "contact@example-2.com",
+      "website": "https://example-2114.com",
+      "rating": 4.3,
+      "reviews": 434,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 15:29:40",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electrician à 197 Rue Zerktouni, Agadir, Morocco, j'ai remarqué que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\n\nEn tant que spécialiste du digital local, je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Casablanca Electrician Center 3 👋 J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré. Je peux vous aider à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Casablanca Electrician Center 3, c'est [Votre Nom]. J'appelle les Electrician de 197 Rue Zerktouni, Agadir, Morocco pour une proposition rapide.\nHOOK: J'ai vu que vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré.\nVALUE: On aide spécifiquement les Electrician à installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electrician par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "no_whatsapp",
+        "pain_point": "vos clients ne peuvent pas vous joindre facilement via WhatsApp, votre canal préféré",
+        "solution": "installer un bouton WhatsApp pour capturer 3x plus d'appels commerciaux"
+      }
+    },
+    {
+      "name": "Imperial Electrician Group 5",
+      "category": "Electrician",
+      "address": "30 Avenue des FAR, Agadir, Morocco",
+      "phone": "+212 5 62 77 86 68",
+      "email": null,
+      "website": "https://example-4716.com",
+      "rating": 4.7,
+      "reviews": 157,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 15:29:40",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": true,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 15,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electrician à 30 Avenue des FAR, Agadir, Morocco, j'ai remarqué que la lenteur de votre site augmente vos taux de rebond.\n\nEn tant que spécialiste du digital local, je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Imperial Electrician Group 5 👋 J'ai vu que la lenteur de votre site augmente vos taux de rebond. Je peux vous aider à optimiser les performances et améliorer l'expérience utilisateur rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Imperial Electrician Group 5, c'est [Votre Nom]. J'appelle les Electrician de 30 Avenue des FAR, Agadir, Morocco pour une proposition rapide.\nHOOK: J'ai vu que la lenteur de votre site augmente vos taux de rebond.\nVALUE: On aide spécifiquement les Electrician à optimiser les performances et améliorer l'expérience utilisateur. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electrician par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "slow_website",
+        "pain_point": "la lenteur de votre site augmente vos taux de rebond",
+        "solution": "optimiser les performances et améliorer l'expérience utilisateur"
+      }
+    },
+    {
+      "name": "Maghreb Electrician Artisan 4",
+      "category": "Electrician",
+      "address": "130 Rue Zerktouni, Agadir, Morocco",
+      "phone": "+212 7 26 93 69 10",
+      "email": null,
+      "website": "https://example-3638.com",
+      "rating": 4.5,
+      "reviews": 449,
+      "source": "Mock Data",
+      "scraped_at": "2025-12-21 15:29:40",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": false,
+        "bad_rating": false,
+        "slow_website": false,
+        "no_whatsapp": false,
+        "no_ssl": false,
+        "needs_seo": true,
+        "broken_link": false
+      },
+      "priority_score": 5,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Electrician à 130 Rue Zerktouni, Agadir, Morocco, j'ai remarqué que les prospects ne vous trouvent pas malgré une bonne offre.\n\nEn tant que spécialiste du digital local, je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Maghreb Electrician Artisan 4 👋 J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre. Je peux vous aider à améliorer votre visibilité en ligne pour attirer un trafic qualifié rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Maghreb Electrician Artisan 4, c'est [Votre Nom]. J'appelle les Electrician de 130 Rue Zerktouni, Agadir, Morocco pour une proposition rapide.\nHOOK: J'ai vu que les prospects ne vous trouvent pas malgré une bonne offre.\nVALUE: On aide spécifiquement les Electrician à améliorer votre visibilité en ligne pour attirer un trafic qualifié. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Electrician par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "needs_seo",
+        "pain_point": "les prospects ne vous trouvent pas malgré une bonne offre",
+        "solution": "améliorer votre visibilité en ligne pour attirer un trafic qualifié"
+      }
+    }
+  ]
+}

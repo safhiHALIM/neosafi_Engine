@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Top \"Plombier\" Center 1",
+    "category": "\"Plombier\"",
+    "address": "13 Main St, \"Paris\"",
+    "phone": "+33 1 40 94 60",
+    "email": "contact@example-0.com",
+    "website": "https://www.example-0.com",
+    "rating": 3.6,
+    "reviews": 16,
+    "maps_link": "https://maps.google.com/?q=Top+\"Plombier\"+Center+1",
+    "scraped_at": "2025-12-20 04:02:25",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": true,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false
+    },
+    "priority_score": 25,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche \"Plombier\" à 13 Main St, \"Paris\" et j'ai vu que votre note Google est de 3.6/5.\n\nJe peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Top \"Plombier\" Center 1, j'ai vu que j'ai vu que votre note Google est de 3.6/5. Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai vu que votre note Google est de 3.6/5.\nVALUE: On aide les \"Plombier\" à remonter votre note moyenne et gérer vos avis automatiquement.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "City \"Plombier\" Solutions 3",
+    "category": "\"Plombier\"",
+    "address": "54 Main St, \"Paris\"",
+    "phone": "+33 1 48 87 77",
+    "email": "contact@example-2.com",
+    "website": "https://www.example-2.com",
+    "rating": 4.0,
+    "reviews": 272,
+    "maps_link": "https://maps.google.com/?q=City+\"Plombier\"+Solutions+3",
+    "scraped_at": "2025-12-20 04:02:25",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": true,
+      "slow_website": false,
+      "no_whatsapp": true,
+      "no_ssl": false,
+      "needs_seo": true
+    },
+    "priority_score": 25,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche \"Plombier\" à 54 Main St, \"Paris\" et j'ai vu que votre note Google est de 4.0/5.\n\nJe peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour City \"Plombier\" Solutions 3, j'ai vu que j'ai vu que votre note Google est de 4.0/5. Je peux vous aider à remonter votre note moyenne et gérer vos avis automatiquement. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que j'ai vu que votre note Google est de 4.0/5.\nVALUE: On aide les \"Plombier\" à remonter votre note moyenne et gérer vos avis automatiquement.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  },
+  {
+    "name": "Elite \"Plombier\" Group 2",
+    "category": "\"Plombier\"",
+    "address": "62 Main St, \"Paris\"",
+    "phone": "+33 1 26 58 28",
+    "email": "contact@example-1.com",
+    "website": "https://www.example-1.com",
+    "rating": 4.6,
+    "reviews": 471,
+    "maps_link": "https://maps.google.com/?q=Elite+\"Plombier\"+Group+2",
+    "scraped_at": "2025-12-20 04:02:25",
+    "needs_profile": {
+      "no_website": false,
+      "low_reviews": false,
+      "bad_rating": false,
+      "slow_website": false,
+      "no_whatsapp": false,
+      "no_ssl": false,
+      "needs_seo": false
+    },
+    "priority_score": 0,
+    "offer": {
+      "email": "Bonjour,\n\nJe suis tombé sur votre fiche \"Plombier\" à 62 Main St, \"Paris\" et votre présence digitale pourrait être optimisée.\n\nJe peux vous aider à booster votre visibilité locale en moins de 7 jours.\n\nSeriez-vous disponible pour un court échange de 5 min ?\n\nCordialement,",
+      "whatsapp": "Bonjour Elite \"Plombier\" Group 2, j'ai vu que votre présence digitale pourrait être optimisée. Je peux vous aider à booster votre visibilité locale. Dispo pour en parler ?",
+      "call_script": "INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.\nHOOK: J'ai vu que votre présence digitale pourrait être optimisée.\nVALUE: On aide les \"Plombier\" à booster votre visibilité locale.\nCLOSE: Avez-vous un moment demain ?"
+    }
+  }
+]

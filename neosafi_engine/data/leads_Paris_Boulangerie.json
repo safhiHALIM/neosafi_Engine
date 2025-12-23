@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "exported_at": "2025-12-20T17:27:42.120520",
+    "total_leads": 1,
+    "valid_leads": 1,
+    "invalid_leads": 0
+  },
+  "leads": [
+    {
+      "name": "Boulangerie, Pâtisserie de France",
+      "category": "Boulangerie",
+      "address": "Paris",
+      "phone": "Numéro de téléphone: 0633-476345 ",
+      "website": "https://app.site123.com/?w=9342007&disableCache=4441655",
+      "rating": 0.0,
+      "reviews": 0,
+      "maps_link": "https://www.google.com/maps/place/Boulangerie,+P%C3%A2tisserie+de+France/@40.5846012,-13.6600023,5z/data=!4m10!1m2!2m1!1sBoulangerie+in+Paris!3m6!1s0xda91d00094073e1:0x4f279090e1e0bda7!8m2!3d33.2577038!4d-8.5092588!15sChRCb3VsYW5nZXJpZSBpbiBQYXJpc5IBBmJha2VyeeABAA!16s%2Fg%2F11vy6z4t2l?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "scraped_at": "2025-12-20 17:27:36",
+      "needs_profile": {
+        "no_website": false,
+        "low_reviews": true,
+        "bad_rating": true,
+        "slow_website": true,
+        "no_whatsapp": true,
+        "no_ssl": false,
+        "needs_seo": false,
+        "broken_link": false
+      },
+      "priority_score": 55,
+      "offer": {
+        "email": "Bonjour,\n\nLors de ma prospection auprès des Boulangerie à Paris, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.\n\nEn tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.\n\nAuriez-vous 15 minutes cette semaine pour en discuter sans engagement ?\n\nCordialement,",
+        "whatsapp": "Bonjour Boulangerie, Pâtisserie de France 👋 J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients. Je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation rapidement. Vous avez 5 min pour en parler ?",
+        "call_script": "INTRO: Bonjour Boulangerie, Pâtisserie de France, c'est [Votre Nom]. J'appelle les Boulangerie de Paris pour une proposition rapide.\nHOOK: J'ai vu que votre note Google est une vraie limite pour attirer de nouveaux clients.\nVALUE: On aide spécifiquement les Boulangerie à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Ça prend environ 2 semaines.\nSOCIAL_PROOF: Nous travaillons avec environ 15-20 Boulangerie par mois dans votre secteur.\nCLOSE: Ça vous intéresse ? On peut voir ça rapidement ?",
+        "primary_need": "bad_rating",
+        "pain_point": "votre note Google est une vraie limite pour attirer de nouveaux clients",
+        "solution": "mettre en place une stratégie de gestion d'avis pour remonter votre notation"
+      }
+    }
+  ]
+}

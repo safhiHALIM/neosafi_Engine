@@ -1,0 +1,162 @@
+================================================================================
+NEOSAFI ENGINE - LEADS SUMMARY
+================================================================================
+
+Generated: 2025-12-20 16:58:21
+Total Leads: 5
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #1: City Restaurant Solutions 2
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 16 Main St, New York, USA
+Phone: +33 1 12 97 93
+Website: https://www.example-1.com
+Rating: 3.1/5
+Reviews: 341
+
+IDENTIFIED NEEDS:
+  • bad_rating
+  • slow_website
+  • no_whatsapp
+  • needs_seo
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: votre note Google est une vraie limite pour attirer de nouveaux clients
+  Solution: mettre en place une stratégie de gestion d'avis pour remonter votre notation
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 16 Main St, New York, USA, j'ai remarqué que votre note Google est une vraie limite pour attirer de nouveaux clients.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une stratégie de gestion d'avis pour remonter votre notation. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #2: Top Restaurant Solutions 3
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 43 Main St, New York, USA
+Phone: +33 1 30 17 44
+Website: https://www.example-2.com
+Rating: 4.0/5
+Reviews: 480
+
+IDENTIFIED NEEDS:
+  • bad_rating
+
+PRIMARY OPPORTUNITY:
+  Need: bad_rating
+  Pain Point: une faible moyenne vous handicape face à vos concurrents locaux
+  Solution: améliorer systématiquement vos avis clients et votre crédibilité
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 43 Main St, New York, USA, j'ai remarqué que une faible moyenne vous handicape face à vos concurrents locaux.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer systématiquement vos avis clients et votre crédibilité. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #3: Elite Restaurant Hub 5
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 98 Main St, New York, USA
+Phone: +33 1 86 54 94
+Website: https://www.example-4.com
+Rating: 4.9/5
+Reviews: 383
+
+IDENTIFIED NEEDS:
+  • slow_website
+
+PRIMARY OPPORTUNITY:
+  Need: slow_website
+  Pain Point: votre site est lent et fait fuir les visiteurs impatients
+  Solution: accélérer significativement votre site pour retenir les clients
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 98 Main St, New York, USA, j'ai remarqué que votre site est lent et fait fuir les visiteurs impatients.
+
+En tant que spécialiste du digital local, je peux vous aider à accélérer significativement votre site pour retenir les clients. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #4: Top Restaurant Services 1
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 63 Main St, New York, USA
+Phone: +33 1 41 32 95
+Website: https://www.example-0.com
+Rating: 5.0/5
+Reviews: 122
+
+IDENTIFIED NEEDS:
+
+PRIMARY OPPORTUNITY:
+  Need: generic
+  Pain Point: votre présence digitale pourrait être optimisée
+  Solution: améliorer votre stratégie de visibilité locale
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 63 Main St, New York, USA, j'ai remarqué que votre présence digitale pourrait être optimisée.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #5: Premium Restaurant Center 4
+────────────────────────────────────────────────────────────────────────────────
+Category: Restaurant
+Address: 94 Main St, New York, USA
+Phone: +33 1 55 21 48
+Website: https://www.example-3.com
+Rating: 4.4/5
+Reviews: 499
+
+IDENTIFIED NEEDS:
+
+PRIMARY OPPORTUNITY:
+  Need: generic
+  Pain Point: votre présence digitale pourrait être optimisée
+  Solution: améliorer votre stratégie de visibilité locale
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Restaurant à 94 Main St, New York, USA, j'ai remarqué que votre présence digitale pourrait être optimisée.
+
+En tant que spécialiste du digital local, je peux vous aider à améliorer votre stratégie de visibilité locale. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+================================================================================
+END OF REPORT
+================================================================================

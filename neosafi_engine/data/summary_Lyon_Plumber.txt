@@ -1,0 +1,107 @@
+================================================================================
+NEOSAFI ENGINE - LEADS SUMMARY
+================================================================================
+
+Generated: 2025-12-21 01:12:06
+Total Leads: 3
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #1: Plombier 7
+────────────────────────────────────────────────────────────────────────────────
+Category: Plumber
+Address: Lyon
+Phone: None
+Website: None
+Rating: 0.0/5
+Reviews: 0
+
+IDENTIFIED NEEDS:
+  • no_website
+  • low_reviews
+  • bad_rating
+
+PRIMARY OPPORTUNITY:
+  Need: no_website
+  Pain Point: votre absence en ligne vous fait perdre des prospects qualifiés
+  Solution: mettre en place une présence web qui booste vos réservations
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Plumber à Lyon, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #2: Plomberie Roche
+────────────────────────────────────────────────────────────────────────────────
+Category: Plumber
+Address: Lyon
+Phone: None
+Website: None
+Rating: 0.0/5
+Reviews: 0
+
+IDENTIFIED NEEDS:
+  • no_website
+  • low_reviews
+  • bad_rating
+
+PRIMARY OPPORTUNITY:
+  Need: no_website
+  Pain Point: votre absence en ligne vous fait perdre des prospects qualifiés
+  Solution: mettre en place une présence web qui booste vos réservations
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Plumber à Lyon, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+────────────────────────────────────────────────────────────────────────────────
+LEAD #3: Dépannage 24 - plomberie chauffage lyon
+────────────────────────────────────────────────────────────────────────────────
+Category: Plumber
+Address: Lyon
+Phone: None
+Website: None
+Rating: 0.0/5
+Reviews: 0
+
+IDENTIFIED NEEDS:
+  • no_website
+  • low_reviews
+  • bad_rating
+
+PRIMARY OPPORTUNITY:
+  Need: no_website
+  Pain Point: votre absence en ligne vous fait perdre des prospects qualifiés
+  Solution: mettre en place une présence web qui booste vos réservations
+
+OUTREACH MESSAGE:
+Bonjour,
+
+Lors de ma prospection auprès des Plumber à Lyon, j'ai remarqué que votre absence en ligne vous fait perdre des prospects qualifiés.
+
+En tant que spécialiste du digital local, je peux vous aider à mettre en place une présence web qui booste vos réservations. Beaucoup de professionnels comme vous ont déjà augmenté leur chiffre d'affaires en adressant ce point.
+
+Auriez-vous 15 minutes cette semaine pour en discuter sans engagement ?
+
+Cordialement,
+
+
+================================================================================
+END OF REPORT
+================================================================================

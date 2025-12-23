@@ -1,0 +1,25 @@
+name,category,address,phone,email,website,rating,reviews,maps_link,scraped_at,priority_score,need_no_website,need_low_reviews,need_bad_rating,need_slow_website,need_no_whatsapp,need_no_ssl,need_needs_seo,need_broken_link,offer_email,offer_whatsapp,offer_call_script
+"Local ""Dentist"" Center 1","""Dentist""","96 Main St, ""Paris""",+33 1 16 75 96,contact@example-0.com,https://www.example-0.com,3.9,28,"https://maps.google.com/?q=Local+""Dentist""+Center+1",2025-12-20 14:40:54,80,False,False,True,False,True,False,True,True,"Bonjour,
+
+Je suis tombé sur votre fiche ""Dentist"" à 96 Main St, ""Paris"" et j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.
+
+Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour Local ""Dentist"" Center 1, j'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour. Je peux vous aider à réparer votre accès et remettre en ligne une vitrine performante. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que j'ai remarqué que le lien vers votre site web ne fonctionne pas, ce qui vous fait perdre des clients chaque jour.
+VALUE: On aide les ""Dentist"" à réparer votre accès et remettre en ligne une vitrine performante.
+CLOSE: Avez-vous un moment demain ?"
+"Local ""Dentist"" Hub 2","""Dentist""","1 Main St, ""Paris""",+33 1 48 69 81,contact@example-1.com,https://www.example-1.com,4.2,377,"https://maps.google.com/?q=Local+""Dentist""+Hub+2",2025-12-20 14:40:54,20,False,False,False,False,True,False,False,False,"Bonjour,
+
+Je suis tombé sur votre fiche ""Dentist"" à 1 Main St, ""Paris"" et il est impossible de vous contacter en un clic via WhatsApp sur votre site.
+
+Je peux vous aider à installer un bouton de chat WhatsApp pour capturer 3x plus de prospects en moins de 7 jours.
+
+Seriez-vous disponible pour un court échange de 5 min ?
+
+Cordialement,","Bonjour Local ""Dentist"" Hub 2, j'ai vu que il est impossible de vous contacter en un clic via WhatsApp sur votre site. Je peux vous aider à installer un bouton de chat WhatsApp pour capturer 3x plus de prospects. Dispo pour en parler ?","INTRO: Bonjour, je suis [Votre Nom], je vous appelle concernant votre fiche Google.
+HOOK: J'ai vu que il est impossible de vous contacter en un clic via WhatsApp sur votre site.
+VALUE: On aide les ""Dentist"" à installer un bouton de chat WhatsApp pour capturer 3x plus de prospects.
+CLOSE: Avez-vous un moment demain ?"
